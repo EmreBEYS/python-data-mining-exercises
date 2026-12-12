@@ -1,9 +1,9 @@
 # İlerleme
 
-Son uygulama: 00-01. Uygulama grubu: 3.
-Kitap uyarlaması: 2;
+Son uygulama: 00-02. Uygulama grubu: 18.
+Kitap uyarlaması: 16;
 ikame veri üzerinde kitap işlemi: 0;
-özgün ek: 1.
+özgün ek: 2.
 
 Kaynak dosyası 150 görüntü içerir, basılı 141. sayfada biter. Basılı 104 ve 142-144
 mevcut değildir. 00-05 bu nedenle kaynak doğrulaması açısından kısmi kalır.

@@ -5,7 +5,7 @@
 | Sprint | Konu | Durum |
 |---|---|---|
 | 00-01 | Veri madenciliğine giriş ve altyapı | Uygulandı; doğrulama raporuna bakınız |
-| 00-02 | Python programlama | Planlandı |
+| 00-02 | Python programlama | Uygulandı; doğrulama raporuna bakınız |
 | 00-03 | Veri hazırlama ve ön işleme | Planlandı |
 | 00-04 | NumPy | Planlandı |
 | 00-05 | Pandas | Planlandı |
