@@ -48,3 +48,16 @@ Sayım birimi: bir konuya ait ilişkili kod bloklarının oluşturduğu uygulama
 | B4-09 | npy, txt ve sayısal CSV | 118-119 | Kitap uyarlaması | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
 | B4-10 | Sıralı ve logaritmik diziler | 120-121 | Kitap uyarlaması | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
 | E4-01 | Gerçek performans ölçümü | ek | Özgün ek uygulama | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
+| R5-01 | CSV ve read_table | 123-126 | Kitaptaki işlemler / özgün ikame veri | [01-structures-and-selection](../notebooks/05-pandas/01-structures-and-selection.ipynb) |
+| B5-01 | Series ve DataFrame oluşturma | 126-127 | Kitap uyarlaması | [01-structures-and-selection](../notebooks/05-pandas/01-structures-and-selection.ipynb) |
+| B5-02 | Pandas Index | 128 | Kitap uyarlaması | [01-structures-and-selection](../notebooks/05-pandas/01-structures-and-selection.ipynb) |
+| B5-03 | loc, iloc, at, iat ve güncelleme | 129-132 | Kitap uyarlaması | [01-structures-and-selection](../notebooks/05-pandas/01-structures-and-selection.ipynb) |
+| R5-02 | Boolean filtreler, query, isin, between | 129 | Kitaptaki işlemler / özgün ikame veri | [01-structures-and-selection](../notebooks/05-pandas/01-structures-and-selection.ipynb) |
+| R5-03 | Eksik veri, tekrarlar ve silme/ekleme | 132 | Kitaptaki işlemler / özgün ikame veri | [02-cleaning-and-analysis](../notebooks/05-pandas/02-cleaning-and-analysis.ipynb) |
+| R5-04 | Frekans, temel istatistik ve groupby | 133-136 | Kitaptaki işlemler / özgün ikame veri | [02-cleaning-and-analysis](../notebooks/05-pandas/02-cleaning-and-analysis.ipynb) |
+| R5-05 | apply, map ve takım içi ölçekleme | 136-137 | Kitaptaki işlemler / özgün ikame veri | [02-cleaning-and-analysis](../notebooks/05-pandas/02-cleaning-and-analysis.ipynb) |
+| R5-06 | Sıralama, rename, insert, sample ve tür seçimi | 137-140 | Kitaptaki işlemler / özgün ikame veri | [02-cleaning-and-analysis](../notebooks/05-pandas/02-cleaning-and-analysis.ipynb) |
+| E5-01 | merge, pivot, replace ve ek analiz | 132-133 kavramları | Özgün ek uygulama | [02-cleaning-and-analysis](../notebooks/05-pandas/02-cleaning-and-analysis.ipynb) |
+| R5-07 | CSV parametreleri ve dışa aktarma | 140-141 | Kitaptaki işlemler / özgün ikame veri | [03-input-output](../notebooks/05-pandas/03-input-output.ipynb) |
+| E5-02 | JSON ve SQLite roundtrip | ek; 140 yöntem listesi | Özgün ek uygulama | [03-input-output](../notebooks/05-pandas/03-input-output.ipynb) |
+| E5-03 | CSV ve Excel sonuç teslimi | ek; 142-144 yok | Özgün ek uygulama | [03-input-output](../notebooks/05-pandas/03-input-output.ipynb) |

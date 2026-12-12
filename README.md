@@ -5,7 +5,7 @@ Emre Kul | İnönü Üniversitesi Bilgisayar Mühendisliği | Veri Madenciliği
 Caner Erden'in **Python ile Veri Madenciliği, 2. baskı** kitabındaki konulara ait
 açıklamalı, yürütülebilir eğitim çözümleri. Türkçe anlatım ve İngilizce değişken/dosya adları kullanılır.
 
-**Durum:** 00-04 uygulama aşaması. Eksik kaynaklar ve doğrulama sınırları
+**Durum:** İlk beş sprintin uygulamaları GitHub sprint dallarında yayımlanıyor; kaynak eksikleri raporda belirtiliyor. Eksik kaynaklar ve doğrulama sınırları
 [ilerleme raporunda](docs/PROGRESS.md) açıkça tutulur. PDF depoya eklenmez.
 Kitap uyarlamaları, özgün ekler ve ikame veriyle gösterilen işlemler ayrı etiketlenir.
 Kitaptaki tüm örneklerin eksiksiz tamamlandığı iddiası yoktur; tarama 141. sayfada biter.
@@ -47,6 +47,9 @@ python -m notebook
 - [03-data-preprocessing / 03-cleaning-and-scaling](notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb)
 - [04-numpy / 01-arrays-and-indexing](notebooks/04-numpy/01-arrays-and-indexing.ipynb)
 - [04-numpy / 02-operations-and-files](notebooks/04-numpy/02-operations-and-files.ipynb)
+- [05-pandas / 01-structures-and-selection](notebooks/05-pandas/01-structures-and-selection.ipynb)
+- [05-pandas / 02-cleaning-and-analysis](notebooks/05-pandas/02-cleaning-and-analysis.ipynb)
+- [05-pandas / 03-input-output](notebooks/05-pandas/03-input-output.ipynb)
 
 ## Doğrulama
 
@@ -69,6 +72,8 @@ Yapılandırılmış CI ile gerçekten tamamlanmış CI koşuları aynı şey de
 - [Sayfa referanslı uygulama envanteri](docs/EXERCISE_INDEX.md)
 - [Kaynak eksikleri ve düzeltmeler](docs/SOURCE_AUDIT.md)
 - [İlerleme ve doğrulama](docs/PROGRESS.md)
+- [Teslim raporu](docs/DELIVERY.md)
+- [Veri kökeni ve ikameler](docs/DATASETS.md)
 
 Ham ve işlenmiş veriler datasets altında, grafikler outputs/figures altında,
 hesap ve ölçüm sonuçları outputs/results altında üretilir. Özgün ikame veriler

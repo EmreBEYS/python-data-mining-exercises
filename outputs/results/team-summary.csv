@@ -1,0 +1,5 @@
+Team,count,salary_mean,salary_sum
+Engineering,4,61250.0,245000.0
+Finance,4,53000.0,212000.0
+Marketing,3,48000.0,144000.0
+Unknown,1,38000.0,38000.0

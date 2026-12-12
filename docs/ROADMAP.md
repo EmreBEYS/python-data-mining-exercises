@@ -8,7 +8,7 @@
 | 00-02 | Python programlama | Uygulandı; doğrulama raporuna bakınız |
 | 00-03 | Veri hazırlama ve ön işleme | Uygulandı; doğrulama raporuna bakınız |
 | 00-04 | NumPy | Uygulandı; doğrulama raporuna bakınız |
-| 00-05 | Pandas | Planlandı |
+| 00-05 | Pandas | Mevcut kaynak uygulandı; 142-144 eksik |
 | 00-06 | Matplotlib ve Seaborn | Planlandı |
 | 00-07 | Scikit-learn temelleri | Planlandı |
 | 00-08 | Doğrusal regresyon | Planlandı |
