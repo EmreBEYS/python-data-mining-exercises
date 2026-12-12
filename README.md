@@ -1,5 +1,68 @@
 # Python Data Mining Exercises
 
-Emre Kul - İnönü Üniversitesi Veri Madenciliği ders çalışmaları.
+Emre Kul | İnönü Üniversitesi Bilgisayar Mühendisliği | Veri Madenciliği
 
-Caner Erden, Python ile Veri Madenciliği (2. baskı) bölüm uygulamaları sprint dallarında geliştirilmektedir.
+Caner Erden'in **Python ile Veri Madenciliği, 2. baskı** kitabındaki konulara ait
+açıklamalı, yürütülebilir eğitim çözümleri. Türkçe anlatım ve İngilizce değişken/dosya adları kullanılır.
+
+**Durum:** 00-01 uygulama aşaması. Eksik kaynaklar ve doğrulama sınırları
+[ilerleme raporunda](docs/PROGRESS.md) açıkça tutulur. PDF depoya eklenmez.
+Kitap uyarlamaları, özgün ekler ve ikame veriyle gösterilen işlemler ayrı etiketlenir.
+Kitaptaki tüm örneklerin eksiksiz tamamlandığı iddiası yoktur; tarama 141. sayfada biter.
+
+## Kurulum
+
+Python 3.11 veya 3.12 ile temiz ortam kurulumu:
+
+```sh
+python -m venv .venv
+```
+
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m ipykernel install --user --name python3
+python -m notebook
+```
+
+macOS:
+
+```sh
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m ipykernel install --user --name python3
+python -m notebook
+```
+
+## Notebooklar
+
+- [01-introduction / 01-environment](notebooks/01-introduction/01-environment.ipynb)
+
+## Doğrulama
+
+Depo kökünden:
+
+```sh
+python scripts/run_notebooks.py
+python -m pytest -q
+python -m compileall -q exercises scripts tests
+```
+
+Notebook çalıştırıcısı her dosyayı yeni kernel ile kendi klasöründe baştan sona çalıştırır;
+kullanıcı girdisi beklemez. Veri okumaları çevrimdışıdır. Rastgele örnekler seed içerir.
+GitHub Actions Windows, macOS ve Linux üzerinde Python 3.11/3.12 matrisi kullanır.
+Yapılandırılmış CI ile gerçekten tamamlanmış CI koşuları aynı şey değildir; rapora bakınız.
+
+## Dokümantasyon
+
+- [13 sprintlik yol haritası](docs/ROADMAP.md)
+- [Sayfa referanslı uygulama envanteri](docs/EXERCISE_INDEX.md)
+- [Kaynak eksikleri ve düzeltmeler](docs/SOURCE_AUDIT.md)
+- [İlerleme ve doğrulama](docs/PROGRESS.md)
+
+Ham ve işlenmiş veriler datasets altında, grafikler outputs/figures altında,
+hesap ve ölçüm sonuçları outputs/results altında üretilir. Özgün ikame veriler
+kitabın gerçek veri setleri değildir. Üretilen PNG/PDF taramaları kaynak olarak yayımlanmaz.
+Her sprint ayrı dal ve PR ile ilerler; v1.0.0 yalnız 13 sprint sonunda planlanır.

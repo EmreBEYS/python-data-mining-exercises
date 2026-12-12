@@ -1,0 +1,26 @@
+[
+  {
+    "id": "B1-01",
+    "title": "İlk kod hücresi",
+    "pages": "19",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/01-introduction/01-environment.ipynb",
+    "sprint": 1
+  },
+  {
+    "id": "B1-02",
+    "title": "Markdown ve yardım",
+    "pages": "19-23",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/01-introduction/01-environment.ipynb",
+    "sprint": 1
+  },
+  {
+    "id": "E1-01",
+    "title": "Ortam sürümleri",
+    "pages": "ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/01-introduction/01-environment.ipynb",
+    "sprint": 1
+  }
+]
