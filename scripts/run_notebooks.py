@@ -1,11 +1,15 @@
 """Execute from repository root or any notebook directory."""
 import argparse
 import os
+import asyncio
+import sys
 from pathlib import Path
 import nbformat
 from nbclient import NotebookClient
 
 ROOT = Path(__file__).resolve().parents[1]
+if sys.platform == 'win32':
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 os.environ.setdefault('IPYTHONDIR',str(ROOT/'.venv/ipython'))
 os.environ.setdefault('JUPYTER_RUNTIME_DIR',str(ROOT/'.venv/runtime'))
 parser = argparse.ArgumentParser()

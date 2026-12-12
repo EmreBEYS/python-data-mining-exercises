@@ -1,0 +1,14 @@
+First Name,Gender,Start Date,Last Login Time,Salary,Bonus %,Senior Management,Team
+Ada,Female,01/01/2020,08:30 AM,50000.0,5.0,True,Engineering
+Bora,Male,02/01/2021,09:15 AM,42000.0,3.0,False,Finance
+Ceren,Female,03/01/2022,10:00 AM,65000.0,7.0,True,Engineering
+Deniz,,04/01/2020,08:00 AM,45000.0,4.0,False,Marketing
+Efe,Male,05/01/2019,11:00 AM,70000.0,8.0,True,Finance
+Funda,Female,06/01/2023,01:00 PM,38000.0,2.0,False,
+Gokhan,Male,07/01/2020,09:30 AM,55000.0,6.0,True,Marketing
+Hale,Female,08/01/2024,08:45 AM,,3.5,False,Engineering
+Ipek,Female,09/01/2021,10:15 AM,48000.0,4.5,,Finance
+Kerem,Male,10/01/2018,02:00 PM,80000.0,9.0,True,Engineering
+Lale,Female,11/01/2022,03:00 PM,44000.0,3.0,False,Marketing
+Mert,Male,12/01/2020,04:00 PM,52000.0,5.0,False,Finance
+Mert,Male,12/01/2020,04:00 PM,52000.0,5.0,False,Finance
