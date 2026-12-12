@@ -22,5 +22,125 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/01-introduction/01-environment.ipynb",
     "sprint": 1
+  },
+  {
+    "id": "B2-01",
+    "title": "print ve biçimlendirme",
+    "pages": "29-30",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/01-types-and-functions.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-02",
+    "title": "input, yaş ve para dönüşümü",
+    "pages": "31-32",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/01-types-and-functions.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-03",
+    "title": "Türler, metin ve dilimleme",
+    "pages": "32-35",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/01-types-and-functions.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-04",
+    "title": "Aritmetik, öncelik ve math",
+    "pages": "36-37",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/01-types-and-functions.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-05",
+    "title": "Çember pratiği",
+    "pages": "37-38",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/01-types-and-functions.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-06",
+    "title": "Fonksiyon, argüman, keyword ve docstring",
+    "pages": "39-43",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/01-types-and-functions.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-07",
+    "title": "Liste oluşturma ve düzenleme",
+    "pages": "45-47",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/02-collections-and-control.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-08",
+    "title": "Birleştirme, iç içe listeler ve kopya",
+    "pages": "45,47-49",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/02-collections-and-control.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-09",
+    "title": "Boolean ve koşullar",
+    "pages": "50-51",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/02-collections-and-control.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-10",
+    "title": "for, break, continue, enumerate, sözlük, range",
+    "pages": "52-54",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/02-collections-and-control.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-11",
+    "title": "os ve güvenli klasör işlemleri",
+    "pages": "54",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/03-modules-and-files.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-12",
+    "title": "datetime ve timedelta",
+    "pages": "54-55",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/03-modules-and-files.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-13",
+    "title": "random ve regex",
+    "pages": "55-56",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/03-modules-and-files.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "B2-14",
+    "title": "Metin dosyası okuma/yazma",
+    "pages": "56-57",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/02-python-basics/03-modules-and-files.ipynb",
+    "sprint": 2
+  },
+  {
+    "id": "E2-01",
+    "title": "Pratik önerisi için ek çalışma",
+    "pages": "37 bağlantıları",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/02-python-basics/03-modules-and-files.ipynb",
+    "sprint": 2
   }
 ]

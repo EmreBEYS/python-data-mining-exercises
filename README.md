@@ -5,7 +5,7 @@ Emre Kul | İnönü Üniversitesi Bilgisayar Mühendisliği | Veri Madenciliği
 Caner Erden'in **Python ile Veri Madenciliği, 2. baskı** kitabındaki konulara ait
 açıklamalı, yürütülebilir eğitim çözümleri. Türkçe anlatım ve İngilizce değişken/dosya adları kullanılır.
 
-**Durum:** 00-01 uygulama aşaması. Eksik kaynaklar ve doğrulama sınırları
+**Durum:** 00-02 uygulama aşaması. Eksik kaynaklar ve doğrulama sınırları
 [ilerleme raporunda](docs/PROGRESS.md) açıkça tutulur. PDF depoya eklenmez.
 Kitap uyarlamaları, özgün ekler ve ikame veriyle gösterilen işlemler ayrı etiketlenir.
 Kitaptaki tüm örneklerin eksiksiz tamamlandığı iddiası yoktur; tarama 141. sayfada biter.
@@ -39,6 +39,9 @@ python -m notebook
 ## Notebooklar
 
 - [01-introduction / 01-environment](notebooks/01-introduction/01-environment.ipynb)
+- [02-python-basics / 01-types-and-functions](notebooks/02-python-basics/01-types-and-functions.ipynb)
+- [02-python-basics / 02-collections-and-control](notebooks/02-python-basics/02-collections-and-control.ipynb)
+- [02-python-basics / 03-modules-and-files](notebooks/02-python-basics/03-modules-and-files.ipynb)
 
 ## Doğrulama
 
