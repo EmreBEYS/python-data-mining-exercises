@@ -23,3 +23,4 @@ for path in paths:
                    resources={'metadata': {'path': str(path.parent)}}).execute()
     nbformat.write(doc, path)
     print(f'PASS {path.relative_to(ROOT)}', flush=True)
+print(f'NOTEBOOK_RUN_COMPLETE: {len(paths)}',flush=True)

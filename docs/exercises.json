@@ -262,5 +262,93 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb",
     "sprint": 3
+  },
+  {
+    "id": "B4-01",
+    "title": "Dizi özellikleri ve tür dönüşümü",
+    "pages": "105-108",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/01-arrays-and-indexing.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-02",
+    "title": "arange, linspace ve reshape",
+    "pages": "109",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/01-arrays-and-indexing.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-03",
+    "title": "Rassal diziler",
+    "pages": "110",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/01-arrays-and-indexing.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-04",
+    "title": "İndeks, dilim ve iç içe yapı",
+    "pages": "111-113",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/01-arrays-and-indexing.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-05",
+    "title": "Fancy indexing ve Boolean masking",
+    "pages": "114",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/01-arrays-and-indexing.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-06",
+    "title": "Aritmetik ve özet fonksiyonları",
+    "pages": "114-115",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/02-operations-and-files.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-07",
+    "title": "Broadcasting, dot, reshape ve birleştirme",
+    "pages": "115-117",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/02-operations-and-files.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-08",
+    "title": "Atama, copy ve view",
+    "pages": "117-118",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/02-operations-and-files.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-09",
+    "title": "npy, txt ve sayısal CSV",
+    "pages": "118-119",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/02-operations-and-files.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "B4-10",
+    "title": "Sıralı ve logaritmik diziler",
+    "pages": "120-121",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/04-numpy/02-operations-and-files.ipynb",
+    "sprint": 4
+  },
+  {
+    "id": "E4-01",
+    "title": "Gerçek performans ölçümü",
+    "pages": "ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/04-numpy/02-operations-and-files.ipynb",
+    "sprint": 4
   }
 ]
