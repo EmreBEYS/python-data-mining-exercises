@@ -142,5 +142,125 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/02-python-basics/03-modules-and-files.ipynb",
     "sprint": 2
+  },
+  {
+    "id": "E3-01",
+    "title": "Veri toplama ve veri türleri",
+    "pages": "59-64",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/03-data-preprocessing/01-statistics.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-01",
+    "title": "Aynı ortalama, farklı dağılım",
+    "pages": "65",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/01-statistics.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-02",
+    "title": "Varyans ve standart sapma",
+    "pages": "66",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/01-statistics.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "E3-02",
+    "title": "Ağırlıklı ortalama, normal dağılım ve grafikler",
+    "pages": "64,66-69",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/03-data-preprocessing/01-statistics.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-03",
+    "title": "Öklid, Manhattan, Minkowski ve Chebyshev",
+    "pages": "71-73",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/02-distance-and-similarity.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-04",
+    "title": "Hamming uzaklığı",
+    "pages": "73-74",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/02-distance-and-similarity.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-05",
+    "title": "İki vektörün kosinüsü",
+    "pages": "74-75",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/02-distance-and-similarity.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-06",
+    "title": "Belge benzerliği ve kitap hesabının düzeltilmesi",
+    "pages": "76",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/02-distance-and-similarity.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-07",
+    "title": "Jaccard",
+    "pages": "77-79",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/02-distance-and-similarity.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-08",
+    "title": "Nominal ve ordinal uzaklık matrisi",
+    "pages": "79-81",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/02-distance-and-similarity.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "B3-09",
+    "title": "None, NaN ve eksik veri serisi",
+    "pages": "84-88",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "R3-01",
+    "title": "Titanic işlemlerinin ikame veriyle uygulanması",
+    "pages": "88-93",
+    "origin": "Kitaptaki işlemler / özgün ikame veri",
+    "notebook": "notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "R3-02",
+    "title": "Aykırı değer: IQR ve z skoru",
+    "pages": "93-97",
+    "origin": "Kitaptaki işlemler / özgün ikame veri",
+    "notebook": "notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "R3-03",
+    "title": "Kukla değişkenler ve ölçekleme",
+    "pages": "99-102",
+    "origin": "Kitaptaki işlemler / özgün ikame veri",
+    "notebook": "notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb",
+    "sprint": 3
+  },
+  {
+    "id": "E3-03",
+    "title": "Birleştirme, özellik indirgeme, örneklem ve kesikleştirme",
+    "pages": "98-99",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb",
+    "sprint": 3
   }
 ]
