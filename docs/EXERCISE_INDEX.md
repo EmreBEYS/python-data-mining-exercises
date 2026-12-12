@@ -37,3 +37,14 @@ Sayım birimi: bir konuya ait ilişkili kod bloklarının oluşturduğu uygulama
 | R3-02 | Aykırı değer: IQR ve z skoru | 93-97 | Kitaptaki işlemler / özgün ikame veri | [03-cleaning-and-scaling](../notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb) |
 | R3-03 | Kukla değişkenler ve ölçekleme | 99-102 | Kitaptaki işlemler / özgün ikame veri | [03-cleaning-and-scaling](../notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb) |
 | E3-03 | Birleştirme, özellik indirgeme, örneklem ve kesikleştirme | 98-99 | Özgün ek uygulama | [03-cleaning-and-scaling](../notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb) |
+| B4-01 | Dizi özellikleri ve tür dönüşümü | 105-108 | Kitap uyarlaması | [01-arrays-and-indexing](../notebooks/04-numpy/01-arrays-and-indexing.ipynb) |
+| B4-02 | arange, linspace ve reshape | 109 | Kitap uyarlaması | [01-arrays-and-indexing](../notebooks/04-numpy/01-arrays-and-indexing.ipynb) |
+| B4-03 | Rassal diziler | 110 | Kitap uyarlaması | [01-arrays-and-indexing](../notebooks/04-numpy/01-arrays-and-indexing.ipynb) |
+| B4-04 | İndeks, dilim ve iç içe yapı | 111-113 | Kitap uyarlaması | [01-arrays-and-indexing](../notebooks/04-numpy/01-arrays-and-indexing.ipynb) |
+| B4-05 | Fancy indexing ve Boolean masking | 114 | Kitap uyarlaması | [01-arrays-and-indexing](../notebooks/04-numpy/01-arrays-and-indexing.ipynb) |
+| B4-06 | Aritmetik ve özet fonksiyonları | 114-115 | Kitap uyarlaması | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
+| B4-07 | Broadcasting, dot, reshape ve birleştirme | 115-117 | Kitap uyarlaması | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
+| B4-08 | Atama, copy ve view | 117-118 | Kitap uyarlaması | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
+| B4-09 | npy, txt ve sayısal CSV | 118-119 | Kitap uyarlaması | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
+| B4-10 | Sıralı ve logaritmik diziler | 120-121 | Kitap uyarlaması | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
+| E4-01 | Gerçek performans ölçümü | ek | Özgün ek uygulama | [02-operations-and-files](../notebooks/04-numpy/02-operations-and-files.ipynb) |
