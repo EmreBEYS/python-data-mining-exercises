@@ -558,5 +558,29 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/09-logistic-regression/01-logistic-regression.ipynb",
     "sprint": 9
+  },
+  {
+    "id": "B10-01",
+    "title": "Golf verisi ve safsızlık hesapları",
+    "pages": "264,270,272,276",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/10-decision-trees/01-decision-trees.ipynb",
+    "sprint": 10
+  },
+  {
+    "id": "B10-02",
+    "title": "Information Gain ve ağacın görselleştirilmesi",
+    "pages": "265,272,276-278",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/10-decision-trees/01-decision-trees.ipynb",
+    "sprint": 10
+  },
+  {
+    "id": "E10-03",
+    "title": "Aşırı öğrenmeyi eğitim CV ile kontrol etme",
+    "pages": "288-292; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/10-decision-trees/01-decision-trees.ipynb",
+    "sprint": 10
   }
 ]
