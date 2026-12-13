@@ -77,3 +77,6 @@ Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
 | B10-01 | Golf verisi ve safsızlık hesapları | 264,270,272,276 | Kitap uyarlaması | [Notebook](../notebooks/10-decision-trees/01-decision-trees.ipynb) |
 | B10-02 | Information Gain ve ağacın görselleştirilmesi | 265,272,276-278 | Kitap uyarlaması | [Notebook](../notebooks/10-decision-trees/01-decision-trees.ipynb) |
 | E10-03 | Aşırı öğrenmeyi eğitim CV ile kontrol etme | 288-292; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/10-decision-trees/01-decision-trees.ipynb) |
+| E11-01 | Öklid, merkez güncelleme ve manuel Lloyd | 296; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/11-kmeans/01-kmeans.ipynb) |
+| B11-02 | Kitaptaki Iris kümeleme uygulaması | 299-300 | Kitap uyarlaması | [Notebook](../notebooks/11-kmeans/01-kmeans.ipynb) |
+| E11-03 | Elbow, silhouette ve Ward dendrogramı | 297-299; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/11-kmeans/01-kmeans.ipynb) |

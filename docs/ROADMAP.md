@@ -14,6 +14,6 @@
 | 00-08 | Doğrusal regresyon | Yerel doğrulama başarılı; CI/PR kaydı PUBLICATION.md içinde |
 | 00-09 | Lojistik regresyon | Yerel doğrulama başarılı; CI/PR kaydı PUBLICATION.md içinde |
 | 00-10 | Karar ağaçları | Yerel doğrulama başarılı; CI/PR kaydı PUBLICATION.md içinde |
-| 00-11 | K-Means ve hiyerarşik kümeleme | Planlandı |
+| 00-11 | K-Means ve hiyerarşik kümeleme | Yerel doğrulama başarılı; CI/PR kaydı PUBLICATION.md içinde |
 | 00-12 | Birliktelik analizleri ve Apriori | Planlandı |
 | 00-13 | Makine öğrenmesi uygulamaları, değerlendirme ve v1.0.0 | Planlandı |
