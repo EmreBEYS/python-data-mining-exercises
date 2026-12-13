@@ -63,6 +63,8 @@ python -m notebook
 
 - [K-Means ve hiyerarşik kümeleme](notebooks/11-kmeans/01-kmeans.ipynb)
 
+- [Birliktelik analizi ve Apriori](notebooks/12-association-rules/01-association-rules.ipynb)
+
 ## Doğrulama
 
 Depo kökünden:

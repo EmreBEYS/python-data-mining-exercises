@@ -80,3 +80,6 @@ Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
 | E11-01 | Öklid, merkez güncelleme ve manuel Lloyd | 296; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/11-kmeans/01-kmeans.ipynb) |
 | B11-02 | Kitaptaki Iris kümeleme uygulaması | 299-300 | Kitap uyarlaması | [Notebook](../notebooks/11-kmeans/01-kmeans.ipynb) |
 | E11-03 | Elbow, silhouette ve Ward dendrogramı | 297-299; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/11-kmeans/01-kmeans.ipynb) |
+| B12-01 | Market basket ve manuel destek hesabı | 304-305 | Kitap uyarlaması | [Notebook](../notebooks/12-association-rules/01-association-rules.ipynb) |
+| E12-02 | Apriori ile frequent itemsets | 305-306; özgün Python uygulaması | Özgün ek uygulama | [Notebook](../notebooks/12-association-rules/01-association-rules.ipynb) |
+| E12-03 | Confidence, lift ve kuralların doğrulanması | 305; lift özgün ek | Özgün ek uygulama | [Notebook](../notebooks/12-association-rules/01-association-rules.ipynb) |
