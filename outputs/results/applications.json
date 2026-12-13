@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "origin": "Tamamen özgün sentetik ikame; gerçek Pima/COVID sonucu değil",
+  "classification": {
+    "selected": "logistic",
+    "cv_auc": {
+      "dummy": 0.5,
+      "logistic": 0.8241106719367589,
+      "tree": 0.7611166007905138
+    },
+    "holdout": {
+      "auc": 0.9277777777777778,
+      "accuracy": 0.85,
+      "f1": 0.8524590163934426
+    }
+  },
+  "temporal": {
+    "selected": "linear",
+    "cv_rmse": {
+      "linear": 7.886177014114056,
+      "mlp": 14.398972304645833
+    },
+    "holdout": {
+      "mse": 7.778983362978019,
+      "mae": 2.3832477289518788,
+      "rmse": 2.789082889226855,
+      "r2": 0.9699782622366957
+    },
+    "persistence": {
+      "mse": 13.591180521338293,
+      "mae": 3.1713525033524648,
+      "rmse": 3.6866218305297185,
+      "r2": 0.9475470201611099
+    }
+  },
+  "scenario": "Kronolojik, gözlenen geçmiş ile bir adım tahmin"
+}

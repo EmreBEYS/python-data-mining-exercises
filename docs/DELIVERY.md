@@ -1,82 +1,43 @@
-# İlk beş sprint: uygulama teslim raporu
+# Nihai teslim raporu — v1.0.0
 
-Tarih: 12 Aralık 2026. Geliştirici: Emre Kul.
+13 Aralık 2026 · Emre Kul · İnönü Üniversitesi Bilgisayar Mühendisliği.
 
-Hedef depo: https://github.com/EmreBEYS/python-data-mining-exercises
-
-## Teslim edilen kapsam
-
-| Ölçüt | Gerçek sonuç |
+| Ölçüt | Sonuç |
 |---|---:|
-| Notebook | 12 |
-| Çalıştırılmış kod hücresi | 69 / 69 |
-| Notebook hücre hatası | 0 |
-| Uygulama grubu | 57 |
-| Kitap uyarlaması | 38 |
-| Kitaptaki işlemler, özgün ikame veriyle | 10 |
-| Özgün ek uygulama | 9 |
-| Ham / işlenmiş CSV veri seti | 2 / 2 |
-| Pytest | 31 başarılı, 0 başarısız |
-| Syntax kontrolü | compileall başarılı |
+| Uygulanan sprint | 13 / 13 |
+| Notebook | 20 |
+| Kod hücresi | 103 |
+| Uygulama grubu | 82 |
+| Kitap uyarlaması | 47 |
+| Kitaptaki işlemler / özgün ikame veri | 13 |
+| Özgün ek uygulama | 22 |
+| Başarılı pytest | 65 |
+| Başarısız / hata | 0 |
 
-Sayım birimi ayrı bir konuya ait ilişkili kod bloklarının oluşturduğu gruptur;
-tek tek print satırları ayrıca örnek sayılmaz. Sayfa ve notebook eşleşmeleri
-[envanterde](EXERCISE_INDEX.md), veri kökenleri [veri belgesinde](DATASETS.md) bulunur.
+## Doğrulama ve yayın kapısı
 
-## Sprint durumu
+Başlangıçta mevcut 31 test ve ilk 12 notebook tekrar çalıştırıldı. Son teslimde yeni uygulamalar, bütün markdown dosyalarındaki yerel bağlantılar ve envanterdeki her grubun gerçek notebook bölümüyle eşleşmesi test edilir. Notebooklar hata kabul etmeyen yeni kernel ile çalıştırılır. Syntax ve pip check kontrolleri ayrıca yapılır.
 
-| Sprint | Uygulama | Doğrulama | Açık kalan |
-|---|---|---|---|
-| 00-01 | Giriş, ortam, CI, dokümantasyon | 1 notebook, başlangıçta 2 test | Yerel Jupyter arayüz açılışı test edilmedi; temiz kurulum CI kapsamında |
-| 00-02 | Türler, fonksiyonlar, listeler, modüller, dosyalar | 3 notebook, toplam 11 test | Dış Practice Python 1/6 soru metinleri PDF'de yok |
-| 00-03 | İstatistik, uzaklık, eksik veri, aykırı, kodlama, ölçekleme | 3 notebook, toplam 23 test | Adult indirmesi ve gerçek Titanic sonuçları doğrulanmadı |
-| 00-04 | Diziler, matrisler, kopyalar, dosyalar, performans | 2 notebook, toplam 27 test | Yerelde uygulama kapsamı tamamlandı |
-| 00-05 | Pandas yapıları, seçim, temizleme, analiz ve I/O | 3 notebook, toplam 31 test | Basılı 142-144 yok; yerel openpyxl yok, normal Excel yolu uzak CI kapsamında |
+Yerel sistem Windows/Python 3.14.7; ilk ortam system-site-packages içeren mevcut sanal ortamdır. Temiz kurulum ve Python 3.11/3.12 desteği GitHub Actions’ın altı işiyle sınanır. Yerel Jupyter/Excel arayüzleri elle açılmadı; komut ve veri akışları otomatik doğrulama kapsamındadır. Yerel Python3.14/ZMQ kapanış uyarıları görülebilir; hedef sürümler 3.11/3.12’dir.
 
-İlk beş sprint için **tam ve eksiksiz kitap kapanışı iddia edilmez**. Mevcut
-kaynakta görülen örnek grupları uygulanmıştır; eksikler ve ikameler açık etiketlidir.
-Basılı 104 taramada yoktur; içerik taşıyıp taşımadığı doğrulanamadı.
+Her sprint ayrı dal/PR üzerinden ilerledi. 00-06–00-12’nin son PR CI koşuları 6/6 başarılı görülerek birleştirildi. 00-13 son PR ve main kontrolleri başarılı görülmeden release yayımlanmaz. [Tüm PR/CI bağlantıları](PUBLICATION.md) · [main Actions](https://github.com/EmreBEYS/python-data-mining-exercises/actions?query=branch%3Amain).
 
-## Çalıştırma ortamı ve teknik sorunlar
+Sürüm bağlantısı: [Python Data Mining Exercises — v1.0.0](https://github.com/EmreBEYS/python-data-mining-exercises/releases/tag/v1.0.0).
 
-Windows / Python 3.14.7 üzerinde system-site-packages kullanan sanal ortamla
-çalıştırıldı. Gerçek paket sürümleri outputs/results/environment.json içindedir.
-MacOS ve Linux'ta yerel yürütme yapılmadı. CI Windows/macOS/Linux ve Python
-3.11/3.12 için çalıştırılır. Temiz kurulum ve platform doğrulama sonuçları [PR kontrollerinde](PUBLICATION.md) kayıtlıdır.
+## Kapsam uyumu
 
-İlk yürütmelerde bütün hücreler kaydedildikten sonra Windows/ZMQ kapanışında
-3221225480 çıkış kodu görüldü. Çalıştırıcı Windows'ta Selector olay döngüsünü
-kullanacak şekilde düzeltildi. Düzeltme sonrası giriş notebook'u tekrar çalıştırıldı,
-NOTEBOOK_RUN_COMPLETE ve gerçek alt süreç çıkış kodu 0 doğrulandı.
-Bu politika Python 3.14'te kullanım dışı bırakma uyarısı verir; proje kurulum hedefi
-3.11/3.12'dir. Python 3.16 desteği bu teslimin kapsamına girmez.
+13 bölümün konu kapsamı karşılanır. 00-11 K-Means yanında hiyerarşik kümeleme içerir; 00-13 yalnız doküman kapanışı değildir, iki uçtan uca modelleme akışı içerir. Uygulama sayısı tek tek kod satırları değil 82 konu grubudur; bütün kitap uygulamalarının birebir tamamlandığı iddia edilmez.
 
-Pip üzerinden openpyxl/Notebook kurulumu bu ortamda başarısız oldu. Excel için
-normal Pandas to_excel/read_excel yolu koda konuldu. Yerel çalıştırmada özgün
-düz XLSX yedeği üretildi; ZIP bütünlüğü, XML, satır sayısı ve hücre içeriği kontrol
-edildi. Yerel Excel uygulamasında görsel açılış ve yerel openpyxl roundtrip başarılı sayılmadı. Uzak CI openpyxl kurarak notebook'un normal Pandas Excel yolunu çalıştırır.
-XLSX yedeği yalnız düz tabloları destekler; tarih hücreleri metin olarak yazılır.
+Kitap uyarlamalarında küçük sayısal tablolar ve yöntemler kontrol edildi. PDF/OCR/tarama depoya eklenmedi. [Sayfa eşleştirmesi](EXERCISE_INDEX.md), [kaynak denetimi](SOURCE_AUDIT.md), [veri kökeni](DATASETS.md) ve [sprint raporları](sprints/00-13.md) ayrıntıyı taşır.
 
-İki grafik SVG olarak üretildi ve eşdeğer raster önizlemeleri görsel incelendi.
-Özgün NumPy ölçümü: 100000 eleman, 5 tekrar, tekrar başına 20 işlem.
-Medyan Python süresi yaklaşık 4.917 ms, NumPy 0.0723 ms; bu koşuda yaklaşık
-68 kat oran ölçüldü. Sonuç donanım ve yüke bağlıdır, genel hız garantisi değildir.
+## Eksik veya doğrulanamayan örnekler
 
-## Git ve yayın
+- Gerçek Adult, Titanic, employees, kredi, Pima ve Türkiye COVID verileri bu teslimde temin edilmedi; gerçek veri toplamları ve kitap puanları tekrar üretilmedi.
+- Boston örnekleri güncel sklearn’deki kaldırılmış yükleyiciyle çalıştırılmaz; özgün çoklu regresyon ikamesi kullanılır.
+- Orange GUI yerine özgün Python Apriori vardır; dış Practice Python soruları çözülmüş kitap örneği sayılmaz. Basılı104 içeriği doğrulanmadı.
+- Klinik/finansal gerçek dünya başarısı veya çok adımlı COVID tahmini iddiası yoktur; sentetik uygulamalar ve zaman serisinin bir-adım senaryosu açık belirtilir.
+- Aynı seed aynı ortamda tekrarlanabilirlik sağlar; farklı BLAS/paket sürümlerinde son basamak farkları olabilir. Testler uygun tolerans kullanır.
 
-Beş sprint, ayrı dallar ve Conventional Commits ile GitHub'a aktarılır; her sprint
-kendi PR'si üzerinden testlerden sonra main ile birleştirilir. PR ve CI bağlantıları
-[yayın kaydında](PUBLICATION.md) bulunur. Bu dosya son sprintin içeriğidir;
-en güncel birleştirme durumu GitHub'daki PR durumundan doğrulanabilir.
-Release yayımlanmaz.
+## Bakım
 
-Yerelde ilk hazırlanan tarihçe archive/local-* dallarında korunur. Uzak commit
-nesneleri SHA-1 içerik doğrulamasıyla içeri alınarak çalışma deposu GitHub
-tarihçesine eşitlenir. Sonuç `git log --oneline --graph --all` ile incelenebilir.
-
-## Sprint 00-06 hazırlığı
-
-Matplotlib/Seaborn bağımlılıkları ve şekil çıktı dizini hazırdır. İçindekilerde
-00-06 için basılı 145-188 belirlenmiştir; bölümün gövde sayfaları mevcut PDF'de
-yoktur. Kaynağın devamı gelmeden bu bölümün kitap örnek envanteri çıkarılamaz.
-v1.0.0 release yalnız 13 sprint tamamlandığında planlanmaktadır.
+Bağımlılıklar requirements.txt içindedir; Matplotlib üst sınırı Seaborn0.13’ün vert parametresinin kaldırılacağı3.13 öncesinde tutulur. PNG/NPY/XLSX yeniden üretilen çıktılardır. İşlevsiz .gitkeep dosyaları yalnız dolu dizinlerden kaldırılır. Çalışma kodları önceki beş sprintin testleri korunarak genişletilmiştir.

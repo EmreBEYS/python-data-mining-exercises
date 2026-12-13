@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-13",
+  "local_python": "3.14.7",
+  "local_os": "Windows",
+  "notebooks": 20,
+  "code_cells": 103,
+  "application_groups": 82,
+  "tests": 65,
+  "failures_and_errors": 0,
+  "full_notebook_run_exit_code": 0,
+  "origin_counts": {
+    "Kitap uyarlaması": 47,
+    "Özgün ek uygulama": 22,
+    "Kitaptaki işlemler / özgün ikame veri": 13
+  },
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "nbclient": "0.11.0",
+    "pytest": "9.2.0"
+  }
+}

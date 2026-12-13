@@ -1,6 +1,6 @@
 # Uygulama envanteri
 
-Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
+Sayım birimi: aynı konudaki ilişkili kod bloklarından oluşan uygulama grubu. Tek tek print çağrıları ve ek görsel görüntüleme hücreleri sayılmaz. Toplam 82 grup. Basılı sayfa ile PDF görüntü sırası farklıdır.
 
 | ID | Uygulama | Basılı sayfa | Tür | Notebook |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
 | E5-01 | merge, pivot, replace ve ek analiz | 132-133 kavramları | Özgün ek uygulama | [Notebook](../notebooks/05-pandas/02-cleaning-and-analysis.ipynb) |
 | R5-07 | CSV parametreleri ve dışa aktarma | 140-141 | Kitaptaki işlemler / özgün ikame veri | [Notebook](../notebooks/05-pandas/03-input-output.ipynb) |
 | E5-02 | JSON ve SQLite roundtrip | ek; 140 yöntem listesi | Özgün ek uygulama | [Notebook](../notebooks/05-pandas/03-input-output.ipynb) |
-| E5-03 | CSV ve Excel sonuç teslimi | ek; 142-144 yok | Özgün ek uygulama | [Notebook](../notebooks/05-pandas/03-input-output.ipynb) |
+| E5-03 | CSV ve Excel sonuç teslimi | 142-143; özgün uygulama | Özgün ek uygulama | [Notebook](../notebooks/05-pandas/03-input-output.ipynb) |
 | B6-01 | Sinüs, kosinüs, kare ve dosyaya kayıt | 166 | Kitap uyarlaması | [Notebook](../notebooks/06-visualization/01-visualization.ipynb) |
 | B6-02 | Yaş histogramı ve sütun grafiği | 169,172 | Kitap uyarlaması | [Notebook](../notebooks/06-visualization/01-visualization.ipynb) |
 | E6-03 | Scatter, box plot ve korelasyon ısı haritası | 147,177; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/06-visualization/01-visualization.ipynb) |
@@ -83,3 +83,6 @@ Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
 | B12-01 | Market basket ve manuel destek hesabı | 304-305 | Kitap uyarlaması | [Notebook](../notebooks/12-association-rules/01-association-rules.ipynb) |
 | E12-02 | Apriori ile frequent itemsets | 305-306; özgün Python uygulaması | Özgün ek uygulama | [Notebook](../notebooks/12-association-rules/01-association-rules.ipynb) |
 | E12-03 | Confidence, lift ve kuralların doğrulanması | 305; lift özgün ek | Özgün ek uygulama | [Notebook](../notebooks/12-association-rules/01-association-rules.ipynb) |
+| R13-01 | Diyabet şemasında sızıntısız sınıflandırma (sentetik) | 311-312 | Kitaptaki işlemler / özgün ikame veri | [Notebook](../notebooks/13-applications/01-applications.ipynb) |
+| R13-02 | Trend, gecikmeler ve doğrusal/MLP zaman değerlendirmesi | 316-317 | Kitaptaki işlemler / özgün ikame veri | [Notebook](../notebooks/13-applications/01-applications.ipynb) |
+| E13-03 | Karşılaştırmalı model raporu ve yeniden üretim | 197-200; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/13-applications/01-applications.ipynb) |
