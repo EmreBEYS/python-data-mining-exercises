@@ -67,3 +67,7 @@ Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
 | B7-01 | Çevrimdışı veri, X/y ve tabakalı bölme | 203-207 | Kitap uyarlaması | [Notebook](../notebooks/07-scikit-learn/01-scikit-learn.ipynb) |
 | E7-02 | Standardizasyon, MinMax ve birim norm | 209-212; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/07-scikit-learn/01-scikit-learn.ipynb) |
 | E7-03 | Pipeline, çapraz doğrulama ve metrikler | 193-196,214-216; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/07-scikit-learn/01-scikit-learn.ipynb) |
+| B8-01 | Reklam ve satış: elle en küçük kareler | 222-225 | Kitap uyarlaması | [Notebook](../notebooks/08-linear-regression/01-linear-regression.ipynb) |
+| E8-02 | Hata ölçütleri ve gerçek/tahmin grafiği | 225,232; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/08-linear-regression/01-linear-regression.ipynb) |
+| E8-03 | Çoklu regresyon ve bağımsız test | 241-248; özgün ikame | Özgün ek uygulama | [Notebook](../notebooks/08-linear-regression/01-linear-regression.ipynb) |
+| E8-04 | Gradyan azalması ve Ridge karşılaştırması | 233-241; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/08-linear-regression/01-linear-regression.ipynb) |

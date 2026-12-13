@@ -30,3 +30,9 @@ Yerel Windows / Python 3.14.7: 32 başarılı, 0 başarısız test; 13 notebook 
 Iris, X/y ayrımı, tabakalı eğitim/test, üç ölçekleme yaklaşımı, Pipeline ve beş katlı CV tamamlandı.
 
 Yerel Windows / Python 3.14.7: 34 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 14 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.
+
+## Sprint 00-08
+
+Basit/çoklu EKK, dört hata metriği, gerçek/tahmin grafiği, gradyan azalması ve Ridge tamamlandı.
+
+Yerel Windows / Python 3.14.7: 40 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 15 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.
