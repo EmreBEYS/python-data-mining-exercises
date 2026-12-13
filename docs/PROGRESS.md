@@ -54,3 +54,9 @@ Yerel Windows / Python 3.14.7: 48 başarılı, 0 başarısız test. Yeni noteboo
 Manuel/sklearn K-Means, merkez güncelleme, boş küme, yakınsama sınırı, elbow, silhouette ve Ward dendrogramı tamamlandı.
 
 Yerel Windows / Python 3.14.7: 53 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 18 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.
+
+## Sprint 00-12
+
+Apriori, frequent itemsets, market basket, support/confidence/lift ve bağımsız tam tarama doğrulaması tamamlandı.
+
+Yerel Windows / Python 3.14.7: 59 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 19 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.

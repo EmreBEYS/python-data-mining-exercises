@@ -70,3 +70,5 @@ Resmî API belgeleri:
 00-10: basılı264,265,270,272,276 (PDF272,273,278,280,284) görsel incelendi. Golf Tablo10-1 elle aktarıldı ve 9/5 sınıf dağılımı test edildi. Çok dallı ID3 hesabı ile sklearn CART/OHE ağacı ayrıldı. Gini kazancında erken yuvarlama yerine 0.11632653 kullanıldı. Iris CV/budama uygulaması özgün ektir.
 
 00-11: s.297,299,300 (PDF305,307,308) görsel incelendi. Iris uygulaması kitap uyarlamasıdır. n_jobs kaldırıldı, n_init açık belirtildi. Manuel Lloyd, silhouette değerlendirmesi ve Ward kodu özgün genişletmedir; hiyerarşik konu ROADMAP gereğidir. Resmî API: https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html
+
+00-12: s.304-306 (PDF312-314) görsel incelendi. Tablo12-1 beş sepeti doğrulandı. s.305 2/3=0.6 hatası 0.666667 olarak düzeltildi. 0.6 destek eşiğinde üçlü adayın desteği0.4 olup elenir. Apriori Python kodu ve lift özgün genişletmedir; Orange GUI yeniden uygulanmış sayılmaz.

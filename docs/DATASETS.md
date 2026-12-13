@@ -22,3 +22,5 @@ CSV, JSON ve SVG sonuçları örnek çıktı olarak sürümlenir.
 credit_synthetic.csv: seed42 ile üretilen 300 satır, 4 sütun. Tamamen kurgusal; kitap kredi dosyası değildir. Üreteç exercises/classification.py içindedir; notebook çevrimdışı CSV çıktısını oluşturur.
 
 golf_book.csv: 14 satır, 5 sütun; s.264 Tablo10-1 küçük eğitim tablosunun sayısal uyarlaması. Etiket: oyna=1, oynama=0; hava ve değişken adları İngilizceye çevrildi.
+
+baskets_book.csv: s.304 Tablo12-1/12-2 üzerinden 5 sepet ×6 ürün ikili gösterimi. Ürün etiketleri notebookta Türkçe karşılıklarıyla eşleştirilir; gerçek müşteri kimliği içermez.

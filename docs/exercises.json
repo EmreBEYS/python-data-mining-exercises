@@ -606,5 +606,29 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/11-kmeans/01-kmeans.ipynb",
     "sprint": 11
+  },
+  {
+    "id": "B12-01",
+    "title": "Market basket ve manuel destek hesabı",
+    "pages": "304-305",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/12-association-rules/01-association-rules.ipynb",
+    "sprint": 12
+  },
+  {
+    "id": "E12-02",
+    "title": "Apriori ile frequent itemsets",
+    "pages": "305-306; özgün Python uygulaması",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/12-association-rules/01-association-rules.ipynb",
+    "sprint": 12
+  },
+  {
+    "id": "E12-03",
+    "title": "Confidence, lift ve kuralların doğrulanması",
+    "pages": "305; lift özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/12-association-rules/01-association-rules.ipynb",
+    "sprint": 12
   }
 ]
