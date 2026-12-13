@@ -53,6 +53,8 @@ python -m notebook
 
 - [Veri görselleştirme](notebooks/06-visualization/01-visualization.ipynb)
 
+- [Scikit-learn ile güvenilir deney tasarımı](notebooks/07-scikit-learn/01-scikit-learn.ipynb)
+
 ## Doğrulama
 
 Depo kökünden:

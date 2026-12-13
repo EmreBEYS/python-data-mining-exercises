@@ -10,7 +10,7 @@
 | 00-04 | NumPy | Uygulandı; doğrulama raporuna bakınız |
 | 00-05 | Pandas | Uygulandı; 142-144 yeniden incelendi, veri ikamesi açıklanmıştır |
 | 00-06 | Matplotlib ve Seaborn | Yerel doğrulama başarılı; CI/PR kaydı PUBLICATION.md içinde |
-| 00-07 | Scikit-learn temelleri | Planlandı |
+| 00-07 | Scikit-learn temelleri | Yerel doğrulama başarılı; CI/PR kaydı PUBLICATION.md içinde |
 | 00-08 | Doğrusal regresyon | Planlandı |
 | 00-09 | Lojistik regresyon | Planlandı |
 | 00-10 | Karar ağaçları | Planlandı |

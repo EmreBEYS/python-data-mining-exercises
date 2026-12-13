@@ -18,3 +18,7 @@ https://github.com/EmreBEYS/python-data-mining-exercises/actions
 Yerel nihai doğrulama: 12 notebook, 69/69 kod hücresi, 31 başarılı test.
 Kaynakta 142-144 eksik olduğundan kitap kapsamı eksiksiz kapanmış sayılmaz.
 PDF yayımlanmaz. v1.0.0 yalnız 13 sprintin sonunda planlanır; bu teslimde release yoktur.
+
+| 00-06 | sprint/00-06-visualization | https://github.com/EmreBEYS/python-data-mining-exercises/pull/6 |
+
+00-06 CI: https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49069971941 — altı iş başarılı, PR birleştirildi.

@@ -64,3 +64,6 @@ Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
 | B6-01 | Sinüs, kosinüs, kare ve dosyaya kayıt | 166 | Kitap uyarlaması | [Notebook](../notebooks/06-visualization/01-visualization.ipynb) |
 | B6-02 | Yaş histogramı ve sütun grafiği | 169,172 | Kitap uyarlaması | [Notebook](../notebooks/06-visualization/01-visualization.ipynb) |
 | E6-03 | Scatter, box plot ve korelasyon ısı haritası | 147,177; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/06-visualization/01-visualization.ipynb) |
+| B7-01 | Çevrimdışı veri, X/y ve tabakalı bölme | 203-207 | Kitap uyarlaması | [Notebook](../notebooks/07-scikit-learn/01-scikit-learn.ipynb) |
+| E7-02 | Standardizasyon, MinMax ve birim norm | 209-212; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/07-scikit-learn/01-scikit-learn.ipynb) |
+| E7-03 | Pipeline, çapraz doğrulama ve metrikler | 193-196,214-216; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/07-scikit-learn/01-scikit-learn.ipynb) |
