@@ -16,7 +16,7 @@ Her sprint ayrı dal ve Conventional Commit ile aktarılır; bütün notebooklar
 | 00-10 | sprint/00-10-decision-trees | [#10](https://github.com/EmreBEYS/python-data-mining-exercises/pull/10) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49071825038) |
 | 00-11 | sprint/00-11-kmeans | [#11](https://github.com/EmreBEYS/python-data-mining-exercises/pull/11) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49072378812) |
 | 00-12 | sprint/00-12-association-rules | [#12](https://github.com/EmreBEYS/python-data-mining-exercises/pull/12) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49072825640) |
-| 00-13 | sprint/00-13-finalization | Son sprint PR’si oluşturuluyor | Yayın kapısı |
+| 00-13 | sprint/00-13-finalization | [#13](https://github.com/EmreBEYS/python-data-mining-exercises/pull/13) | [Kontroller](https://github.com/EmreBEYS/python-data-mining-exercises/pull/13/checks) |
 
 [Son main Actions koşuları](https://github.com/EmreBEYS/python-data-mining-exercises/actions?query=branch%3Amain) · [v1.0.0 sürüm sayfası](https://github.com/EmreBEYS/python-data-mining-exercises/releases/tag/v1.0.0).
 
