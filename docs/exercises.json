@@ -454,5 +454,29 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/05-pandas/03-input-output.ipynb",
     "sprint": 5
+  },
+  {
+    "id": "B6-01",
+    "title": "Sinüs, kosinüs, kare ve dosyaya kayıt",
+    "pages": "166",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/06-visualization/01-visualization.ipynb",
+    "sprint": 6
+  },
+  {
+    "id": "B6-02",
+    "title": "Yaş histogramı ve sütun grafiği",
+    "pages": "169,172",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/06-visualization/01-visualization.ipynb",
+    "sprint": 6
+  },
+  {
+    "id": "E6-03",
+    "title": "Scatter, box plot ve korelasyon ısı haritası",
+    "pages": "147,177; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/06-visualization/01-visualization.ipynb",
+    "sprint": 6
   }
 ]
