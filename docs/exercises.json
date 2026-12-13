@@ -450,7 +450,7 @@
   {
     "id": "E5-03",
     "title": "CSV ve Excel sonuç teslimi",
-    "pages": "ek; 142-144 yok",
+    "pages": "142-143; özgün uygulama",
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/05-pandas/03-input-output.ipynb",
     "sprint": 5
@@ -630,5 +630,29 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/12-association-rules/01-association-rules.ipynb",
     "sprint": 12
+  },
+  {
+    "id": "R13-01",
+    "title": "Diyabet şemasında sızıntısız sınıflandırma (sentetik)",
+    "pages": "311-312",
+    "origin": "Kitaptaki işlemler / özgün ikame veri",
+    "notebook": "notebooks/13-applications/01-applications.ipynb",
+    "sprint": 13
+  },
+  {
+    "id": "R13-02",
+    "title": "Trend, gecikmeler ve doğrusal/MLP zaman değerlendirmesi",
+    "pages": "316-317",
+    "origin": "Kitaptaki işlemler / özgün ikame veri",
+    "notebook": "notebooks/13-applications/01-applications.ipynb",
+    "sprint": 13
+  },
+  {
+    "id": "E13-03",
+    "title": "Karşılaştırmalı model raporu ve yeniden üretim",
+    "pages": "197-200; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/13-applications/01-applications.ipynb",
+    "sprint": 13
   }
 ]

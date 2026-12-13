@@ -1,20 +1,18 @@
 # Python Data Mining Exercises
 
-Emre Kul | İnönü Üniversitesi Bilgisayar Mühendisliği | Veri Madenciliği
+**Emre Kul · İnönü Üniversitesi · Bilgisayar Mühendisliği · Veri Madenciliği**
 
-Caner Erden'in **Python ile Veri Madenciliği, 2. baskı** kitabındaki konulara ait
-açıklamalı, yürütülebilir eğitim çözümleri. Türkçe anlatım ve İngilizce değişken/dosya adları kullanılır.
+Caner Erden’in *Python ile Veri Madenciliği*, 2. baskı konularıyla eşleştirilmiş Türkçe eğitim uygulamaları. **v1.0.0 için 13/13 sprint, 20 çalıştırılabilir notebook, 82 uygulama grubu ve 65 otomatik test.**
 
-**Durum:** İlk beş sprintin uygulamaları GitHub sprint dallarında yayımlanıyor; kaynak eksikleri raporda belirtiliyor. Eksik kaynaklar ve doğrulama sınırları
-[ilerleme raporunda](docs/PROGRESS.md) açıkça tutulur. PDF depoya eklenmez.
-Kitap uyarlamaları, özgün ekler ve ikame veriyle gösterilen işlemler ayrı etiketlenir.
-Kitaptaki tüm örneklerin eksiksiz tamamlandığı iddiası yoktur. Güncel PDF 333 sayfadır; ayrıntılı kaynak incelemesi SOURCE_AUDIT.md içindedir.
+Kitap uyarlamaları, özgün ekler ve özgün veri ikameleri ayrı etiketlidir. Kitabın tamamının veya bütün sayısal çıktılarının birebir kopyası değildir. Kaynak PDF yayımlanmaz; güncel dosya 333 sayfadır. [Kaynak incelemesi](docs/SOURCE_AUDIT.md) ve [veri kökeni](docs/DATASETS.md) sınırları açıklar.
 
 ## Kurulum
 
-Python 3.11 veya 3.12 ile temiz ortam kurulumu:
+Python **3.11 veya 3.12** kullanın. Paket kurulumu internet gerektirir; sonraki veri/model çalışmaları çevrimdışıdır.
 
 ```sh
+git clone https://github.com/EmreBEYS/python-data-mining-exercises.git
+cd python-data-mining-exercises
 python -m venv .venv
 ```
 
@@ -27,7 +25,9 @@ python -m ipykernel install --user --name python3
 python -m notebook
 ```
 
-macOS:
+Aktivasyon kullanılmazsa komutlarda python yerine `.venv\Scripts\python.exe` yazılabilir.
+
+macOS ve Linux:
 
 ```sh
 source .venv/bin/activate
@@ -36,60 +36,55 @@ python -m ipykernel install --user --name python3
 python -m notebook
 ```
 
-## Notebooklar
+## Konular ve notebooklar
 
-- [01-introduction / 01-environment](notebooks/01-introduction/01-environment.ipynb)
-- [02-python-basics / 01-types-and-functions](notebooks/02-python-basics/01-types-and-functions.ipynb)
-- [02-python-basics / 02-collections-and-control](notebooks/02-python-basics/02-collections-and-control.ipynb)
-- [02-python-basics / 03-modules-and-files](notebooks/02-python-basics/03-modules-and-files.ipynb)
-- [03-data-preprocessing / 01-statistics](notebooks/03-data-preprocessing/01-statistics.ipynb)
-- [03-data-preprocessing / 02-distance-and-similarity](notebooks/03-data-preprocessing/02-distance-and-similarity.ipynb)
-- [03-data-preprocessing / 03-cleaning-and-scaling](notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb)
-- [04-numpy / 01-arrays-and-indexing](notebooks/04-numpy/01-arrays-and-indexing.ipynb)
-- [04-numpy / 02-operations-and-files](notebooks/04-numpy/02-operations-and-files.ipynb)
-- [05-pandas / 01-structures-and-selection](notebooks/05-pandas/01-structures-and-selection.ipynb)
-- [05-pandas / 02-cleaning-and-analysis](notebooks/05-pandas/02-cleaning-and-analysis.ipynb)
-- [05-pandas / 03-input-output](notebooks/05-pandas/03-input-output.ipynb)
-
-- [Veri görselleştirme](notebooks/06-visualization/01-visualization.ipynb)
-
-- [Scikit-learn ile güvenilir deney tasarımı](notebooks/07-scikit-learn/01-scikit-learn.ipynb)
-
-- [Doğrusal regresyon: matematikten modele](notebooks/08-linear-regression/01-linear-regression.ipynb)
-
-- [Lojistik regresyon ile ikili sınıflandırma](notebooks/09-logistic-regression/01-logistic-regression.ipynb)
-
-- [Karar ağaçları: entropi, kazanç ve budama](notebooks/10-decision-trees/01-decision-trees.ipynb)
-
-- [K-Means ve hiyerarşik kümeleme](notebooks/11-kmeans/01-kmeans.ipynb)
-
-- [Birliktelik analizi ve Apriori](notebooks/12-association-rules/01-association-rules.ipynb)
+- [01-introduction](notebooks/01-introduction/01-environment.ipynb)
+- [02-python-basics](notebooks/02-python-basics/01-types-and-functions.ipynb)
+- [02-python-basics](notebooks/02-python-basics/02-collections-and-control.ipynb)
+- [02-python-basics](notebooks/02-python-basics/03-modules-and-files.ipynb)
+- [03-data-preprocessing](notebooks/03-data-preprocessing/01-statistics.ipynb)
+- [03-data-preprocessing](notebooks/03-data-preprocessing/02-distance-and-similarity.ipynb)
+- [03-data-preprocessing](notebooks/03-data-preprocessing/03-cleaning-and-scaling.ipynb)
+- [04-numpy](notebooks/04-numpy/01-arrays-and-indexing.ipynb)
+- [04-numpy](notebooks/04-numpy/02-operations-and-files.ipynb)
+- [05-pandas](notebooks/05-pandas/01-structures-and-selection.ipynb)
+- [05-pandas](notebooks/05-pandas/02-cleaning-and-analysis.ipynb)
+- [05-pandas](notebooks/05-pandas/03-input-output.ipynb)
+- [06-visualization](notebooks/06-visualization/01-visualization.ipynb)
+- [07-scikit-learn](notebooks/07-scikit-learn/01-scikit-learn.ipynb)
+- [08-linear-regression](notebooks/08-linear-regression/01-linear-regression.ipynb)
+- [09-logistic-regression](notebooks/09-logistic-regression/01-logistic-regression.ipynb)
+- [10-decision-trees](notebooks/10-decision-trees/01-decision-trees.ipynb)
+- [11-kmeans](notebooks/11-kmeans/01-kmeans.ipynb)
+- [12-association-rules](notebooks/12-association-rules/01-association-rules.ipynb)
+- [13-applications](notebooks/13-applications/01-applications.ipynb)
 
 ## Doğrulama
 
 Depo kökünden:
 
 ```sh
+python -m pip check
+python -m compileall -q exercises scripts tests
 python scripts/run_notebooks.py
 python -m pytest -q
-python -m compileall -q exercises scripts tests
 ```
 
-Notebook çalıştırıcısı her dosyayı yeni kernel ile kendi klasöründe baştan sona çalıştırır;
-kullanıcı girdisi beklemez. Veri okumaları çevrimdışıdır. Rastgele örnekler seed içerir.
-GitHub Actions Windows, macOS ve Linux üzerinde Python 3.11/3.12 matrisi kullanır.
-Yapılandırılmış CI ile gerçekten tamamlanmış CI koşuları aynı şey değildir; rapora bakınız.
+Her notebook kendi klasöründe yeni kernel ile baştan sona çalışır; kullanıcı girdisi veya dış veri indirmesi beklemez. `--chapter 11` gibi bir seçenek yalnız ilgili bölümü yürütür. Model bölmeleri ve özgün üretimler seed=42 kullanır. Matplotlib Agg backend ekran gerektirmez; grafikler outputs/figures, sonuçlar outputs/results altına kaydedilir.
 
-## Dokümantasyon
+GitHub Actions tüm notebookları ve testleri **Windows/macOS/Linux × Python 3.11/3.12** matrisinde çalıştırır; bağımlılık tutarlılığını ve Jupyter komutunu da kontrol eder. Yerel doğrulama Windows/Python 3.14.7’dir; hedef sürümlerin temiz kurulum kanıtı CI kayıtlarıdır.
 
-- [13 sprintlik yol haritası](docs/ROADMAP.md)
-- [Sayfa referanslı uygulama envanteri](docs/EXERCISE_INDEX.md)
-- [Kaynak eksikleri ve düzeltmeler](docs/SOURCE_AUDIT.md)
-- [İlerleme ve doğrulama](docs/PROGRESS.md)
-- [Teslim raporu](docs/DELIVERY.md)
-- [Veri kökeni ve ikameler](docs/DATASETS.md)
+## Belgeler ve sürüm
 
-Ham ve işlenmiş veriler datasets altında, grafikler outputs/figures altında,
-hesap ve ölçüm sonuçları outputs/results altında üretilir. Özgün ikame veriler
-kitabın gerçek veri setleri değildir. Üretilen PNG/PDF taramaları kaynak olarak yayımlanmaz.
-Her sprint ayrı dal ve PR ile ilerler; v1.0.0 yalnız 13 sprint sonunda planlanır.
+- [ROADMAP](docs/ROADMAP.md)
+- [PROGRESS](docs/PROGRESS.md)
+- [EXERCISE_INDEX](docs/EXERCISE_INDEX.md)
+- [SOURCE_AUDIT](docs/SOURCE_AUDIT.md)
+- [DATASETS](docs/DATASETS.md)
+- [DELIVERY](docs/DELIVERY.md)
+- [PR/CI yayın kaydı](docs/PUBLICATION.md)
+- [CHANGELOG](CHANGELOG.md)
+
+Hedef sürüm: [Python Data Mining Exercises — v1.0.0](https://github.com/EmreBEYS/python-data-mining-exercises/releases/tag/v1.0.0). Yayın kapısı son PR ve main kontrollerinin başarıyla bitmesidir.
+
+Bilinen sınırlar: gerçek Adult/Titanic/employees/kredi/Pima/COVID dosyaları ve Boston sonuçları tekrar üretilmedi; ikameler açık etiketlidir. Orange GUI yerine Python Apriori kullanılır. Zaman serisi gözlenen geçmişle bir adım tahmindir. Küçük/sentetik verideki yüksek puan gerçek dünya başarısı iddiası değildir.

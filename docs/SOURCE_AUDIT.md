@@ -1,34 +1,45 @@
-# Kaynak incelemesi ve değişiklikler
+# Kaynak incelemesi — v1.0.0
 
-Ana kaynak: Caner Erden, Python ile Veri Madenciliği, 2. baskı. Kullanıcının
-sağladığı 295398268 baytlık tarama yerelden incelendi. PDF ve OCR metni depoya alınmadı.
-Sayım uygulama grubudur; aynı konuda ardışık print veya dönüşüm çağrıları tek grupta sayılır.
+Ana kaynak: Caner Erden, **Python ile Veri Madenciliği**, 2. baskı. Kaynak kullanıcının İndirilenler klasöründeki 295398268 baytlık PDF’sidir. PDF **333 görüntü** içerir. PDF, sayfa taramaları ve OCR metni GitHub’a eklenmez; açıklamalar özgün Türkçe eğitim anlatımıdır.
 
-| Bölüm | Basılı sayfa | PDF görüntüsü (1 tabanlı) | İnceleme |
+## Önceki kayıt düzeltmesi
+
+Önceki inceleme ilk 150 görüntüde durmuştu. Bu, PDF’nin gerçek sonu değildi. 13 Aralık 2026’da sayfa sayısı yeniden okundu; içindekiler VII-XII ve basılı 142-144 görsel incelendi. 142-143 CSV/Excel kayıt ve yol işlemleri, 144 bölüm özetidir. Mevcut 00-05 kodu bu işlemleri karşılıyordu; yanlış eksik-sayfa ifadeleri temizlendi. E5-03 özgün uygulama etiketi korunup kaynak referansı güncellendi.
+
+## Kalan bölümlerde görsel kontrol edilen kaynaklar
+
+| Sprint | Basılı sayfa | PDF görüntüsü (1 tabanlı) | Kapsam |
 |---|---|---|---|
-| Giriş | 1-26 | 11-36 | Tarama + kod sayfalarının görsel kontrolü |
-| Python | 27-58 | 37-68 | OCR ile inceleme; bozuk OCR kodu çalıştırılmadı |
-| Ön işleme | 59-103 | 69-113 | Sayısal tablolar ayrıca görsel incelendi |
-| NumPy | 105-122 | 114-131 | Kodlar ve matris örneği kontrol edildi |
-| Pandas | 123-141 | 132-150 | 135. sayfa bulanık; görselden temel işlemler okunabildi |
+| 00-06 | 147,166,169,172,177 | 156,175,178,181,186 | Grafik anatomisi, sin/cos/kare, savefig, yaş histogramı, bar, Seaborn |
+| 00-07 | 204,212 | 213,221 | Paket veri setleri ve model eğitimi |
+| 00-08 | 222,223,225,232 | 231,232,234,241 | EKK formülleri, reklam/satış tablosu, regresyon görseli |
+| 00-09 | 255 | 264 | Sigmoid şekli ve kredi şeması |
+| 00-10 | 264,265,270,272,276 | 272,273,278,280,284 | Golf tablosu, entropi, kazanç, Gini |
+| 00-11 | 297,299,300 | 305,307,308 | Elbow, hiyerarşik konu, Iris/K-Means |
+| 00-12 | 304,305,306 | 312,313,314 | Beş sepet, support/confidence, Apriori, Orange anlatımı |
+| 00-13 | 311,312,317 | 319,320,325 | Pima şeması ve doğrusal/MLP zaman uygulaması |
 
-Basılı 104 taramada yoktur; içerik olup olmadığı doğrulanamadı. Basılı 142-144
-dosyada yoktur. Bu sayfalara ait örnek uydurulmadı; 00-05 kaynak bakımından eksiksiz sayılamaz.
-37. sayfadaki Practice Python 1 ve 6 bağlantılarının soru metinleri PDF içinde yoktur;
-bunlar çözülmüş kitap alıştırması sayılmaz. Çember sorusu PDF içinde bulunduğundan çözüldü.
-Birinci bölümdeki Anaconda ve Jupyter menü anlatımları güncel venv kurulumuyla karşılandı.
+Sayfa aralıkları konu referansıdır; aralıktaki bütün sayfaların bütün kodlarının tek tek yeniden üretildiği anlamına gelmez. İlk beş sprintin s.19-141 uygulama envanteri korunmuştur. Basılı 104 önceki incelemede izlenemedi; bu sayfanın içeriği doğrulanmış sayılmaz.
 
-## Veri kaynakları
+## Kaynakla kapsam uyumu ve ikameler
 
-UCI Adult: s.61 indirme gösterimi; veri bu depoya dahil değildir.
-Titanic: s.88 URL'sindeki gerçek veri dosyası sağlanmadı; 891 satırlık özgün sonuçlar
-tekrar üretilemedi. passengers_synthetic.csv tamamen eğitim amacıyla oluşturulmuş
-11 satırlık ikame veridir; gerçek Titanic olarak adlandırılmaz.
-Employees: s.123/140 figshare dosyası sağlanmadı ve ağ DNS erişimi başarısız oldu.
-employees_synthetic.csv özgün küçük veri olacaktır; kitabın 1000 satırlık veri seti değildir.
-Şehir nüfusları (s.127) kitabın örnek sabitleridir, güncel nüfus iddiası değildir.
+- Sin/cos/kare ve yaş histogramı, reklam/satış çiftleri, 14 golf gözlemi, Iris kümeleme ve beş sepet kontrol edilen kitap uyarlamalarıdır. Rastgele örneklerde seed eklendi; rastgele basılı çıktının aynısı beklenmez.
+- Pipeline, sızıntısız CV, ROC/AUC genişletmesi, manuel Lloyd, silhouette, Ward kodu, Python Apriori ve lift özgün eğitim ekleridir. Konu eşleşmesi kitaptaki bütün programların aynısı olduğu anlamına gelmez.
+- Boston load_boston kaldırılmıştır; çoklu regresyonda katsayısı bilinen özgün veri kullanıldı. Boston sayısal sonuçları tekrar üretilmedi.
+- Gerçek Adult, Titanic ve employees dosyaları depoda yoktur. Titanic/employees için küçük özgün ikameler kullanılır.
+- 13.12.2026’da kredi figshare/40508960, COVID figshare/40508939 ve Pima bit.ly/diabets-csv bağlantılarının yerel erişimi DNS hatası verdi. Kredi 300, diyabet şeması 240 ve zaman serisi 100 özgün kayıttır. Gerçek banka/hasta/Türkiye COVID gözlemleri veya kitabın sonuçları değildir.
+- Orange GUI işlemleri Python implementasyonuyla karşılandı; Orange arayüzünün birebir tekrarlandığı iddia edilmez. Practice Python dış bağlantılarındaki soru metinleri ve gerçek veri toplamları doğrulanmış sayılmaz.
 
-## Düzeltmeler
+## Sayısal ve API düzeltmeleri
+
+- s.223 eğim ara yazımındaki 4.841 yerine toplamlarla doğrulanan **4.814**, sabit terim **171.72** kullanıldı.
+- s.225 R² genel olarak 0–1 ile sınırlı değildir; bağımsız testte negatif olabilir.
+- s.276 erken yuvarlama yerine Gini bölme sonrası **0.342857**, azalma **0.11632653** hesaplandı.
+- s.300 kaldırılmış KMeans n_jobs kullanılmaz; n_init=10 açık belirtilir. Küme numaraları sınıf etiketleri değildir.
+- s.305 **2/3 = 0.666667**; 0.6 değil. 0.6 destek eşiğinde 2/5 destekli üçlü küme elenir.
+- Standardizasyon dağılımı normale dönüştürmez. Bütün fit işlemleri yalnız eğitimde; CV’de dönüşümler her kat içinde yapılır.
+
+### İlk beş sprintten korunan düzeltmeler
 
 - s.35 tutarsız değişken adları tek isme çevrildi; İngilizce dosya/değişken adları kullanıldı.
 - s.38 çevre/çap çıktı etiketi düzeltildi; pi için math.pi kullanıldı.
@@ -50,25 +61,13 @@ employees_synthetic.csv özgün küçük veri olacaktır; kitabın 1000 satırl�
 - s.134 karma türlerde mean numeric_only=True veya açık sayısal sütun seçimiyle çağrılır.
 - s.137 takım içi oran için hizalamayı koruyan groupby.transform kullanılır.
 
-Resmî API belgeleri:
-- https://numpy.org/doc/stable/release/1.24.0-notes.html
-- https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.ffill.html
-- https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.nunique.html
+## Resmî API başvuruları
 
-## 13 Aralık 2026 yeniden inceleme
+13.12.2026 kontrolü; eğitim kodu mevcut API’ye göre düzenlenmiştir.
 
-İndirilenler klasöründeki aynı adlı 295398268 baytlık güncel PDF **333 sayfa** içeriyor. Önceki 150 sayfalık sınır, önceki incelemenin sınırıydı; dosyanın sonu değildi. Önceki eksik-sayfa iddiaları bu kayıtla düzeltilmiştir. İçindekiler VII-XII (PDF 5-10) ve basılı 142-144 (PDF 151-153) görsel incelendi: dizin oluşturma, index=False ile CSV ve to_excel işlemleri mevcut 00-05 notebookunda zaten karşılanıyor. 144 bölüm özetidir. Employees verisi hâlâ özgün ikamedir; veri kaynağı eksikliği sürer.
-
-00-06: basılı 147,166,169,172,177 (PDF 156,175,178,181,186) görsel kontrol edildi. Sinüs/kosinüs/kare, savefig ve sentetik yaş histogramı uyarlamadır. Scatter/box/korelasyon galerisi özgün ek olarak etiketlendi. Kitabın bütün kod bloklarının eksiksiz çoğaltıldığı iddiası yoktur.
-
-00-07: basılı 204 (PDF213) ve 212 (PDF221) görsel incelendi. Iris yükleme kitap uyarlaması; pipeline ve sızıntısız CV özgün genişletmedir. Boston yerine Iris sınıflandırması kullanıldığı açıklandı. API: https://scikit-learn.org/stable/common_pitfalls.html ve https://scikit-learn.org/stable/modules/compose.html (13.12.2026 kontrolü).
-
-00-08: s.222,223,225,232 (PDF231,232,234,241) görsel doğrulandı. Reklam/satış çiftleri kitap verisidir. Eğim 4.814; 4.841 ara yazımı düzeltildi. R² testte negatif olabilir. Boston için kaldırılmış load_boston kullanılmaz; çoklu regresyon özgün ikamedir. Gradyan/Ridge kodu özgün ektir. Resmî kaynak: https://scikit-learn.org/1.0/modules/generated/sklearn.datasets.load_boston.html
-
-00-09: s.255 (PDF264) kredi şeması görsel doğrulandı. figshare dosya40508960 için 13.12.2026 HEAD erişimi DNS hatası verdi. 300 satırlık veri özgün ikamedir; kitabın örnek puanları tekrar üretilmedi. ROC/AUC özgün genişletmedir. Kararlı sigmoid için https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.expit.html kontrol edildi.
-
-00-10: basılı264,265,270,272,276 (PDF272,273,278,280,284) görsel incelendi. Golf Tablo10-1 elle aktarıldı ve 9/5 sınıf dağılımı test edildi. Çok dallı ID3 hesabı ile sklearn CART/OHE ağacı ayrıldı. Gini kazancında erken yuvarlama yerine 0.11632653 kullanıldı. Iris CV/budama uygulaması özgün ektir.
-
-00-11: s.297,299,300 (PDF305,307,308) görsel incelendi. Iris uygulaması kitap uyarlamasıdır. n_jobs kaldırıldı, n_init açık belirtildi. Manuel Lloyd, silhouette değerlendirmesi ve Ward kodu özgün genişletmedir; hiyerarşik konu ROADMAP gereğidir. Resmî API: https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html
-
-00-12: s.304-306 (PDF312-314) görsel incelendi. Tablo12-1 beş sepeti doğrulandı. s.305 2/3=0.6 hatası 0.666667 olarak düzeltildi. 0.6 destek eşiğinde üçlü adayın desteği0.4 olup elenir. Apriori Python kodu ve lift özgün genişletmedir; Orange GUI yeniden uygulanmış sayılmaz.
+- https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.savefig.html
+- https://scikit-learn.org/stable/common_pitfalls.html
+- https://scikit-learn.org/stable/modules/compose.html
+- https://scikit-learn.org/1.0/modules/generated/sklearn.datasets.load_boston.html
+- https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html
+- https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.expit.html

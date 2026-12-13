@@ -1,34 +1,23 @@
 # GitHub yayın kaydı
 
-Hedef: https://github.com/EmreBEYS/python-data-mining-exercises
+Her sprint ayrı dal ve Conventional Commit ile aktarılır; bütün notebooklar altı ortamda yürütülür. 00-06–00-12 PR’lerinin aşağıdaki CI koşuları 6/6 başarılı görülerek birleştirildi. 00-13 ve son main durumunun canlı kaynağı ilgili PR Checks/Actions sayfasıdır.
 
-| Sprint | Dal | Pull request |
-|---|---|---|
-| 00-01 | sprint/00-01-project-setup | https://github.com/EmreBEYS/python-data-mining-exercises/pull/1 |
-| 00-02 | sprint/00-02-python-basics | https://github.com/EmreBEYS/python-data-mining-exercises/pull/2 |
-| 00-03 | sprint/00-03-data-preprocessing | https://github.com/EmreBEYS/python-data-mining-exercises/pull/3 |
-| 00-04 | sprint/00-04-numpy | https://github.com/EmreBEYS/python-data-mining-exercises/pull/4 |
-| 00-05 | sprint/00-05-pandas | https://github.com/EmreBEYS/python-data-mining-exercises/pull/5 |
+| Sprint | Dal | PR | CI kanıtı |
+|---|---|---|---|
+| 00-01 | sprint/00-01-project-setup | [#1](https://github.com/EmreBEYS/python-data-mining-exercises/pull/1) | [Kontroller](https://github.com/EmreBEYS/python-data-mining-exercises/pull/1/checks) |
+| 00-02 | sprint/00-02-python-basics | [#2](https://github.com/EmreBEYS/python-data-mining-exercises/pull/2) | [Kontroller](https://github.com/EmreBEYS/python-data-mining-exercises/pull/2/checks) |
+| 00-03 | sprint/00-03-data-preprocessing | [#3](https://github.com/EmreBEYS/python-data-mining-exercises/pull/3) | [Kontroller](https://github.com/EmreBEYS/python-data-mining-exercises/pull/3/checks) |
+| 00-04 | sprint/00-04-numpy | [#4](https://github.com/EmreBEYS/python-data-mining-exercises/pull/4) | [Kontroller](https://github.com/EmreBEYS/python-data-mining-exercises/pull/4/checks) |
+| 00-05 | sprint/00-05-pandas | [#5](https://github.com/EmreBEYS/python-data-mining-exercises/pull/5) | [Kontroller](https://github.com/EmreBEYS/python-data-mining-exercises/pull/5/checks) |
+| 00-06 | sprint/00-06-visualization | [#6](https://github.com/EmreBEYS/python-data-mining-exercises/pull/6) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49069971941) |
+| 00-07 | sprint/00-07-scikit-learn | [#7](https://github.com/EmreBEYS/python-data-mining-exercises/pull/7) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49070419531) |
+| 00-08 | sprint/00-08-linear-regression | [#8](https://github.com/EmreBEYS/python-data-mining-exercises/pull/8) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49070867239) |
+| 00-09 | sprint/00-09-logistic-regression | [#9](https://github.com/EmreBEYS/python-data-mining-exercises/pull/9) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49071298906) |
+| 00-10 | sprint/00-10-decision-trees | [#10](https://github.com/EmreBEYS/python-data-mining-exercises/pull/10) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49071825038) |
+| 00-11 | sprint/00-11-kmeans | [#11](https://github.com/EmreBEYS/python-data-mining-exercises/pull/11) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49072378812) |
+| 00-12 | sprint/00-12-association-rules | [#12](https://github.com/EmreBEYS/python-data-mining-exercises/pull/12) | [6/6 başarılı](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49072825640) |
+| 00-13 | sprint/00-13-finalization | Son sprint PR’si oluşturuluyor | Yayın kapısı |
 
-Her PR için Windows, macOS, Linux ve Python 3.11/3.12 olmak üzere altı ortamda
-bağımlılık kurulumu, syntax kontrolü, bütün notebookların yürütülmesi ve pytest
-çalıştırılır. Canlı sonuçlar PR Checks ve Actions sekmelerindedir:
-https://github.com/EmreBEYS/python-data-mining-exercises/actions
+[Son main Actions koşuları](https://github.com/EmreBEYS/python-data-mining-exercises/actions?query=branch%3Amain) · [v1.0.0 sürüm sayfası](https://github.com/EmreBEYS/python-data-mining-exercises/releases/tag/v1.0.0).
 
-Yerel nihai doğrulama: 12 notebook, 69/69 kod hücresi, 31 başarılı test.
-Kaynakta 142-144 eksik olduğundan kitap kapsamı eksiksiz kapanmış sayılmaz.
-PDF yayımlanmaz. v1.0.0 yalnız 13 sprintin sonunda planlanır; bu teslimde release yoktur.
-
-| 00-06 | sprint/00-06-visualization | https://github.com/EmreBEYS/python-data-mining-exercises/pull/6 |
-
-00-06 CI: https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49069971941 — altı iş başarılı, PR birleştirildi.
-
-00-07: [PR #7](https://github.com/EmreBEYS/python-data-mining-exercises/pull/7), [CI](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49070419531): altı iş başarılı, birleştirildi.
-
-00-08: [PR #8](https://github.com/EmreBEYS/python-data-mining-exercises/pull/8), [CI](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49070867239): altı iş başarılı, birleştirildi.
-
-00-09: [PR #9](https://github.com/EmreBEYS/python-data-mining-exercises/pull/9), [CI](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49071298906): altı iş başarılı, birleştirildi.
-
-00-10: [PR #10](https://github.com/EmreBEYS/python-data-mining-exercises/pull/10), [CI](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49071825038): altı iş başarılı, birleştirildi.
-
-00-11: [PR #11](https://github.com/EmreBEYS/python-data-mining-exercises/pull/11), [CI](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49072378812): altı iş başarılı, birleştirildi.
+Yerel Git DNS erişimi başarısız olduğundan aktarım GitHub Git nesne API’siyle yapıldı. Yerel commit/merge nesneleri SHA doğrulamasıyla uzak tarihe eşitlendi; başarısız git fetch başarılı olarak raporlanmadı.
