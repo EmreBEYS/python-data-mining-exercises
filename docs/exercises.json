@@ -582,5 +582,29 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/10-decision-trees/01-decision-trees.ipynb",
     "sprint": 10
+  },
+  {
+    "id": "E11-01",
+    "title": "Öklid, merkez güncelleme ve manuel Lloyd",
+    "pages": "296; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/11-kmeans/01-kmeans.ipynb",
+    "sprint": 11
+  },
+  {
+    "id": "B11-02",
+    "title": "Kitaptaki Iris kümeleme uygulaması",
+    "pages": "299-300",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/11-kmeans/01-kmeans.ipynb",
+    "sprint": 11
+  },
+  {
+    "id": "E11-03",
+    "title": "Elbow, silhouette ve Ward dendrogramı",
+    "pages": "297-299; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/11-kmeans/01-kmeans.ipynb",
+    "sprint": 11
   }
 ]

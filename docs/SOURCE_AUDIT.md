@@ -68,3 +68,5 @@ Resmî API belgeleri:
 00-09: s.255 (PDF264) kredi şeması görsel doğrulandı. figshare dosya40508960 için 13.12.2026 HEAD erişimi DNS hatası verdi. 300 satırlık veri özgün ikamedir; kitabın örnek puanları tekrar üretilmedi. ROC/AUC özgün genişletmedir. Kararlı sigmoid için https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.expit.html kontrol edildi.
 
 00-10: basılı264,265,270,272,276 (PDF272,273,278,280,284) görsel incelendi. Golf Tablo10-1 elle aktarıldı ve 9/5 sınıf dağılımı test edildi. Çok dallı ID3 hesabı ile sklearn CART/OHE ağacı ayrıldı. Gini kazancında erken yuvarlama yerine 0.11632653 kullanıldı. Iris CV/budama uygulaması özgün ektir.
+
+00-11: s.297,299,300 (PDF305,307,308) görsel incelendi. Iris uygulaması kitap uyarlamasıdır. n_jobs kaldırıldı, n_init açık belirtildi. Manuel Lloyd, silhouette değerlendirmesi ve Ward kodu özgün genişletmedir; hiyerarşik konu ROADMAP gereğidir. Resmî API: https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html

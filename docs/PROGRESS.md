@@ -48,3 +48,9 @@ Yerel Windows / Python 3.14.7: 43 başarılı, 0 başarısız test. Yeni noteboo
 Golf tablosu, entropi, Gini, Information Gain, CART görseli, derinlik seçimi ve budama tamamlandı.
 
 Yerel Windows / Python 3.14.7: 48 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 17 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.
+
+## Sprint 00-11
+
+Manuel/sklearn K-Means, merkez güncelleme, boş küme, yakınsama sınırı, elbow, silhouette ve Ward dendrogramı tamamlandı.
+
+Yerel Windows / Python 3.14.7: 53 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 18 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.

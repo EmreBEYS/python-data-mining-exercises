@@ -61,6 +61,8 @@ python -m notebook
 
 - [Karar ağaçları: entropi, kazanç ve budama](notebooks/10-decision-trees/01-decision-trees.ipynb)
 
+- [K-Means ve hiyerarşik kümeleme](notebooks/11-kmeans/01-kmeans.ipynb)
+
 ## Doğrulama
 
 Depo kökünden:
