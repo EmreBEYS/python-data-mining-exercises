@@ -478,5 +478,29 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/06-visualization/01-visualization.ipynb",
     "sprint": 6
+  },
+  {
+    "id": "B7-01",
+    "title": "Çevrimdışı veri, X/y ve tabakalı bölme",
+    "pages": "203-207",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/07-scikit-learn/01-scikit-learn.ipynb",
+    "sprint": 7
+  },
+  {
+    "id": "E7-02",
+    "title": "Standardizasyon, MinMax ve birim norm",
+    "pages": "209-212; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/07-scikit-learn/01-scikit-learn.ipynb",
+    "sprint": 7
+  },
+  {
+    "id": "E7-03",
+    "title": "Pipeline, çapraz doğrulama ve metrikler",
+    "pages": "193-196,214-216; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/07-scikit-learn/01-scikit-learn.ipynb",
+    "sprint": 7
   }
 ]

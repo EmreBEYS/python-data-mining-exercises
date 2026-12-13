@@ -60,3 +60,5 @@ Resmî API belgeleri:
 İndirilenler klasöründeki aynı adlı 295398268 baytlık güncel PDF **333 sayfa** içeriyor. Önceki 150 sayfalık sınır, önceki incelemenin sınırıydı; dosyanın sonu değildi. Önceki eksik-sayfa iddiaları bu kayıtla düzeltilmiştir. İçindekiler VII-XII (PDF 5-10) ve basılı 142-144 (PDF 151-153) görsel incelendi: dizin oluşturma, index=False ile CSV ve to_excel işlemleri mevcut 00-05 notebookunda zaten karşılanıyor. 144 bölüm özetidir. Employees verisi hâlâ özgün ikamedir; veri kaynağı eksikliği sürer.
 
 00-06: basılı 147,166,169,172,177 (PDF 156,175,178,181,186) görsel kontrol edildi. Sinüs/kosinüs/kare, savefig ve sentetik yaş histogramı uyarlamadır. Scatter/box/korelasyon galerisi özgün ek olarak etiketlendi. Kitabın bütün kod bloklarının eksiksiz çoğaltıldığı iddiası yoktur.
+
+00-07: basılı 204 (PDF213) ve 212 (PDF221) görsel incelendi. Iris yükleme kitap uyarlaması; pipeline ve sızıntısız CV özgün genişletmedir. Boston yerine Iris sınıflandırması kullanıldığı açıklandı. API: https://scikit-learn.org/stable/common_pitfalls.html ve https://scikit-learn.org/stable/modules/compose.html (13.12.2026 kontrolü).

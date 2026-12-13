@@ -24,3 +24,9 @@ Ayrıntılı kapsam ve kalan işler [teslim raporundadır](DELIVERY.md).
 Yedi grafik, dosyaya kayıt, Pearson korelasyonu ve sentetik histogram doğrulandı.
 
 Yerel Windows / Python 3.14.7: 32 başarılı, 0 başarısız test; 13 notebook baştan sona yürütüldü. Syntax kontrolü geçti. Python 3.11/3.12 ve diğer işletim sistemlerinin kanıtı uzak CI kaydındadır.
+
+## Sprint 00-07
+
+Iris, X/y ayrımı, tabakalı eğitim/test, üç ölçekleme yaklaşımı, Pipeline ve beş katlı CV tamamlandı.
+
+Yerel Windows / Python 3.14.7: 34 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 14 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.
