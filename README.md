@@ -8,7 +8,7 @@ açıklamalı, yürütülebilir eğitim çözümleri. Türkçe anlatım ve İngi
 **Durum:** İlk beş sprintin uygulamaları GitHub sprint dallarında yayımlanıyor; kaynak eksikleri raporda belirtiliyor. Eksik kaynaklar ve doğrulama sınırları
 [ilerleme raporunda](docs/PROGRESS.md) açıkça tutulur. PDF depoya eklenmez.
 Kitap uyarlamaları, özgün ekler ve ikame veriyle gösterilen işlemler ayrı etiketlenir.
-Kitaptaki tüm örneklerin eksiksiz tamamlandığı iddiası yoktur; tarama 141. sayfada biter.
+Kitaptaki tüm örneklerin eksiksiz tamamlandığı iddiası yoktur. Güncel PDF 333 sayfadır; ayrıntılı kaynak incelemesi SOURCE_AUDIT.md içindedir.
 
 ## Kurulum
 
@@ -50,6 +50,8 @@ python -m notebook
 - [05-pandas / 01-structures-and-selection](notebooks/05-pandas/01-structures-and-selection.ipynb)
 - [05-pandas / 02-cleaning-and-analysis](notebooks/05-pandas/02-cleaning-and-analysis.ipynb)
 - [05-pandas / 03-input-output](notebooks/05-pandas/03-input-output.ipynb)
+
+- [Veri görselleştirme](notebooks/06-visualization/01-visualization.ipynb)
 
 ## Doğrulama
 

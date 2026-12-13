@@ -18,3 +18,9 @@ Selector düzeltmesi sonrası alt süreç çıkış kodu 0 doğrulandı.
 GitHub aktarımı kullanıcı onayıyla başladı. Beş sprintin PR ve CI bağlantıları [yayın kaydındadır](PUBLICATION.md).
 Kaynak eksikleri nedeniyle özellikle 00-05 tamamen kapatılmış sayılmaz.
 Ayrıntılı kapsam ve kalan işler [teslim raporundadır](DELIVERY.md).
+
+## Sprint 00-06
+
+Yedi grafik, dosyaya kayıt, Pearson korelasyonu ve sentetik histogram doğrulandı.
+
+Yerel Windows / Python 3.14.7: 32 başarılı, 0 başarısız test; 13 notebook baştan sona yürütüldü. Syntax kontrolü geçti. Python 3.11/3.12 ve diğer işletim sistemlerinin kanıtı uzak CI kaydındadır.
