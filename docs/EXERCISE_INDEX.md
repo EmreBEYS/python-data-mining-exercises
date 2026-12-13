@@ -74,3 +74,6 @@ Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
 | B9-01 | Sigmoid ve logit | 252,255 | Kitap uyarlaması | [Notebook](../notebooks/09-logistic-regression/01-logistic-regression.ipynb) |
 | R9-02 | Kredi şeması, OneHot ve model eğitimi | 255-259 | Kitaptaki işlemler / özgün ikame veri | [Notebook](../notebooks/09-logistic-regression/01-logistic-regression.ipynb) |
 | E9-03 | Confusion matrix, metrikler ve ROC–AUC | 195; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/09-logistic-regression/01-logistic-regression.ipynb) |
+| B10-01 | Golf verisi ve safsızlık hesapları | 264,270,272,276 | Kitap uyarlaması | [Notebook](../notebooks/10-decision-trees/01-decision-trees.ipynb) |
+| B10-02 | Information Gain ve ağacın görselleştirilmesi | 265,272,276-278 | Kitap uyarlaması | [Notebook](../notebooks/10-decision-trees/01-decision-trees.ipynb) |
+| E10-03 | Aşırı öğrenmeyi eğitim CV ile kontrol etme | 288-292; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/10-decision-trees/01-decision-trees.ipynb) |

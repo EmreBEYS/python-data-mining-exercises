@@ -42,3 +42,9 @@ Yerel Windows / Python 3.14.7: 40 başarılı, 0 başarısız test. Yeni noteboo
 Kararlı sigmoid, ikili sınıflandırma, olasılıklar, confusion matrix, dört sınıflandırma metriği ve ROC/AUC tamamlandı.
 
 Yerel Windows / Python 3.14.7: 43 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 16 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.
+
+## Sprint 00-10
+
+Golf tablosu, entropi, Gini, Information Gain, CART görseli, derinlik seçimi ve budama tamamlandı.
+
+Yerel Windows / Python 3.14.7: 48 başarılı, 0 başarısız test. Yeni notebook bu sprintte baştan sona yürütüldü; koleksiyonda 17 yürütülmüş notebook bulunur. Tüm koleksiyon altı ortamda CI ile tekrar yürütülür. Syntax kontrolü geçti. Uzak kanıt PUBLICATION.md içindedir.

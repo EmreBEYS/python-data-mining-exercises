@@ -59,6 +59,8 @@ python -m notebook
 
 - [Lojistik regresyon ile ikili sınıflandırma](notebooks/09-logistic-regression/01-logistic-regression.ipynb)
 
+- [Karar ağaçları: entropi, kazanç ve budama](notebooks/10-decision-trees/01-decision-trees.ipynb)
+
 ## Doğrulama
 
 Depo kökünden:
