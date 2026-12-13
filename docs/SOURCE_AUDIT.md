@@ -64,3 +64,5 @@ Resmî API belgeleri:
 00-07: basılı 204 (PDF213) ve 212 (PDF221) görsel incelendi. Iris yükleme kitap uyarlaması; pipeline ve sızıntısız CV özgün genişletmedir. Boston yerine Iris sınıflandırması kullanıldığı açıklandı. API: https://scikit-learn.org/stable/common_pitfalls.html ve https://scikit-learn.org/stable/modules/compose.html (13.12.2026 kontrolü).
 
 00-08: s.222,223,225,232 (PDF231,232,234,241) görsel doğrulandı. Reklam/satış çiftleri kitap verisidir. Eğim 4.814; 4.841 ara yazımı düzeltildi. R² testte negatif olabilir. Boston için kaldırılmış load_boston kullanılmaz; çoklu regresyon özgün ikamedir. Gradyan/Ridge kodu özgün ektir. Resmî kaynak: https://scikit-learn.org/1.0/modules/generated/sklearn.datasets.load_boston.html
+
+00-09: s.255 (PDF264) kredi şeması görsel doğrulandı. figshare dosya40508960 için 13.12.2026 HEAD erişimi DNS hatası verdi. 300 satırlık veri özgün ikamedir; kitabın örnek puanları tekrar üretilmedi. ROC/AUC özgün genişletmedir. Kararlı sigmoid için https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.expit.html kontrol edildi.

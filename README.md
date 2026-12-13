@@ -57,6 +57,8 @@ python -m notebook
 
 - [Doğrusal regresyon: matematikten modele](notebooks/08-linear-regression/01-linear-regression.ipynb)
 
+- [Lojistik regresyon ile ikili sınıflandırma](notebooks/09-logistic-regression/01-logistic-regression.ipynb)
+
 ## Doğrulama
 
 Depo kökünden:

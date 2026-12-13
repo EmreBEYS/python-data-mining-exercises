@@ -18,3 +18,5 @@ NumPy dosya örneklerinde küçük sayısal diziler notebook içinde oluşturulu
 
 XLSX ve NPY dosyaları üretilen yerel çıktılardır ve gitignore kapsamındadır.
 CSV, JSON ve SVG sonuçları örnek çıktı olarak sürümlenir.
+
+credit_synthetic.csv: seed42 ile üretilen 300 satır, 4 sütun. Tamamen kurgusal; kitap kredi dosyası değildir. Üreteç exercises/classification.py içindedir; notebook çevrimdışı CSV çıktısını oluşturur.
