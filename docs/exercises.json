@@ -502,5 +502,37 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/07-scikit-learn/01-scikit-learn.ipynb",
     "sprint": 7
+  },
+  {
+    "id": "B8-01",
+    "title": "Reklam ve satış: elle en küçük kareler",
+    "pages": "222-225",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/08-linear-regression/01-linear-regression.ipynb",
+    "sprint": 8
+  },
+  {
+    "id": "E8-02",
+    "title": "Hata ölçütleri ve gerçek/tahmin grafiği",
+    "pages": "225,232; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/08-linear-regression/01-linear-regression.ipynb",
+    "sprint": 8
+  },
+  {
+    "id": "E8-03",
+    "title": "Çoklu regresyon ve bağımsız test",
+    "pages": "241-248; özgün ikame",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/08-linear-regression/01-linear-regression.ipynb",
+    "sprint": 8
+  },
+  {
+    "id": "E8-04",
+    "title": "Gradyan azalması ve Ridge karşılaştırması",
+    "pages": "233-241; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/08-linear-regression/01-linear-regression.ipynb",
+    "sprint": 8
   }
 ]

@@ -55,6 +55,8 @@ python -m notebook
 
 - [Scikit-learn ile güvenilir deney tasarımı](notebooks/07-scikit-learn/01-scikit-learn.ipynb)
 
+- [Doğrusal regresyon: matematikten modele](notebooks/08-linear-regression/01-linear-regression.ipynb)
+
 ## Doğrulama
 
 Depo kökünden:

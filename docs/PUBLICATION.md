@@ -22,3 +22,5 @@ PDF yayımlanmaz. v1.0.0 yalnız 13 sprintin sonunda planlanır; bu teslimde rel
 | 00-06 | sprint/00-06-visualization | https://github.com/EmreBEYS/python-data-mining-exercises/pull/6 |
 
 00-06 CI: https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49069971941 — altı iş başarılı, PR birleştirildi.
+
+00-07: [PR #7](https://github.com/EmreBEYS/python-data-mining-exercises/pull/7), [CI](https://github.com/EmreBEYS/python-data-mining-exercises/actions/runs/49070419531): altı iş başarılı, birleştirildi.

@@ -10,3 +10,4 @@ Thumbs.db
 *.npy
 *.xlsx
 outputs/figures/06/
+outputs/figures/08-*.png
