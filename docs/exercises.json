@@ -534,5 +534,29 @@
     "origin": "Özgün ek uygulama",
     "notebook": "notebooks/08-linear-regression/01-linear-regression.ipynb",
     "sprint": 8
+  },
+  {
+    "id": "B9-01",
+    "title": "Sigmoid ve logit",
+    "pages": "252,255",
+    "origin": "Kitap uyarlaması",
+    "notebook": "notebooks/09-logistic-regression/01-logistic-regression.ipynb",
+    "sprint": 9
+  },
+  {
+    "id": "R9-02",
+    "title": "Kredi şeması, OneHot ve model eğitimi",
+    "pages": "255-259",
+    "origin": "Kitaptaki işlemler / özgün ikame veri",
+    "notebook": "notebooks/09-logistic-regression/01-logistic-regression.ipynb",
+    "sprint": 9
+  },
+  {
+    "id": "E9-03",
+    "title": "Confusion matrix, metrikler ve ROC–AUC",
+    "pages": "195; özgün ek",
+    "origin": "Özgün ek uygulama",
+    "notebook": "notebooks/09-logistic-regression/01-logistic-regression.ipynb",
+    "sprint": 9
   }
 ]

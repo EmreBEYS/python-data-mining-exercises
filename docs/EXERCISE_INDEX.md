@@ -71,3 +71,6 @@ Sayım birimi: birbiriyle ilişkili kod bloklarından oluşan uygulama grubu.
 | E8-02 | Hata ölçütleri ve gerçek/tahmin grafiği | 225,232; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/08-linear-regression/01-linear-regression.ipynb) |
 | E8-03 | Çoklu regresyon ve bağımsız test | 241-248; özgün ikame | Özgün ek uygulama | [Notebook](../notebooks/08-linear-regression/01-linear-regression.ipynb) |
 | E8-04 | Gradyan azalması ve Ridge karşılaştırması | 233-241; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/08-linear-regression/01-linear-regression.ipynb) |
+| B9-01 | Sigmoid ve logit | 252,255 | Kitap uyarlaması | [Notebook](../notebooks/09-logistic-regression/01-logistic-regression.ipynb) |
+| R9-02 | Kredi şeması, OneHot ve model eğitimi | 255-259 | Kitaptaki işlemler / özgün ikame veri | [Notebook](../notebooks/09-logistic-regression/01-logistic-regression.ipynb) |
+| E9-03 | Confusion matrix, metrikler ve ROC–AUC | 195; özgün ek | Özgün ek uygulama | [Notebook](../notebooks/09-logistic-regression/01-logistic-regression.ipynb) |
